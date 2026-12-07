@@ -1,0 +1,2017 @@
+
+
+######## pnpm exec astryx build "mobile-first dark booking app for a car detailing studio: landing page with hero photo and wide Book button, services list with prices, work gallery, date and time slot picker, booking form, confirmation, my booking page with cancel, bottom navigation"
+Build kit for "mobile-first dark booking app for a car detailing studio: landing page with hero photo and wide Book button, services list with prices, work gallery, date and time slot picker, booking form, confirmation, my booking page with cancel, bottom navigation"
+
+Start from the TEMPLATE and build its parts with COMPONENTS. A BLOCK EXAMPLE shows how a part is built.
+Changing a page you already have? Keep it, and add components; read a block example when it helps.
+
+TEMPLATE
+The closest template; none is exactly this page. Scaffold it, then replace its content. Keep its layout and spacing.
+
+name:        centered-hero
+package:     @astryxdesign/core
+description: Symmetrical centered stack (headline, short blurb, paired call-to-action buttons) resting on one wide full-bleed picture, with nothing on either flank competing.
+command:     pnpm exec astryx template centered-hero --type page src/pages/centered-hero.tsx
+
+Install missing dependencies: pnpm add @heroicons/react@"^2.2.0"
+
+OTHER TEMPLATES
+If the layout is wrong, scaffold one of these instead. All page templates: pnpm exec astryx template --list --type page
+
+name:        gallery-hero
+package:     @astryxdesign/core
+description: Centered stack (headline, short blurb, call-to-action buttons) resolving into a multi-image photo grid rather than one wide full-bleed picture, so the imagery reads as a set.
+command:     pnpm exec astryx template gallery-hero --type page src/pages/gallery-hero.tsx
+
+name:        checkout-wizard
+package:     @astryxdesign/core
+description: Multi-step checkout, cart, order, and payment wizard with a running summary that recalculates as answers change.
+command:     pnpm exec astryx template checkout-wizard --type page src/pages/checkout-wizard.tsx
+
+BLOCK EXAMPLES
+Examples of parts like yours, for reference only (top 3 of 5; --verbose for all). Read one: pnpm exec astryx template <name>
+
+name:        DateTimeInputShowcase
+package:     @astryxdesign/core
+description: A combined date and time picker.
+
+name:        BottomSheetShowcase
+package:     @astryxdesign/core
+description: A mobile filter surface that rises from the bottom edge.
+
+name:        BottomSheetNoScrim
+package:     @astryxdesign/core
+description: Keeps the page visible and interactive behind a non-modal bottom sheet.
+
+COMPONENTS
+For the parts you build in the template (top 3 of 6; --verbose for all). Read one: pnpm exec astryx component <name>
+
+name:        BottomSheet
+package:     @astryxdesign/core
+description: A mobile touch surface for filters, actions, forms, and detail views that should rise from the bottom of the viewport.
+
+name:        useLightbox
+package:     @astryxdesign/core
+description: State management and accessible trigger wiring for Lightbox.
+
+name:        Banner
+package:     @astryxdesign/core
+description: Banner shows a persistent message at the top of a page or section.
+
+frame:      AppShell, TopNav, SideNav, Layout
+foundation: VStack, HStack, Grid, StackItem, Card, Section, Text, Heading, Button, Icon, Badge, Divider
+
+
+######## pnpm exec astryx docs
+Docs tree
+
+authoring             Build an npm package that adds components, templates, themes, docs, and codemods to Astryx apps,
+                      and look up every field of every file it holds. - @astryxdesign/cli
+calendars             Show dates in the Persian, Hebrew, Hijri, Buddhist, Japanese, Chinese, Dangi, and other calendars
+                      while values stay Gregorian ISO dates. - @astryxdesign/cli
+cli                   Commands, programmatic APIs, and output contracts. Building an integration is under `astryx docs
+                      authoring`. - @astryxdesign/cli
+foundations           Color, elevation, icons, illustrations, motion, shape, and spacing: the visual foundations every
+                      component builds on. Each topic keeps its own name; open one by it. - @astryxdesign/cli
+global                Install Astryx once on your computer and use it in any folder. Each project still runs its own
+                      version of Astryx, so a global install never changes what a project gets. - @astryxdesign/cli
+guides                Guides that stand on their own: getting started, principles, theming, and working with AI. Each
+                      topic keeps its own name; open one by it. - @astryxdesign/cli
+internationalization  Set the active locale, load catalogs, coexist with your own i18n library, show other calendars,
+                      handle RTL, and test translations. - @astryxdesign/cli
+layout                Build an app layout outside-in: scaffold the regions, structure the content, tune the spacing,
+                      then adapt across widths. - @astryxdesign/cli
+migration             Migrate an existing Tailwind, shadcn, or Radix app to the design system incrementally - setup,
+                      component replacement, and verification. - @astryxdesign/cli
+styling               Customize component appearance: xstyle, Tailwind, className, rest props, compound components, data
+                      attribute selectors, tokens, and StyleX setup. - @astryxdesign/cli
+styling-libraries     Integrate Tailwind, StyleX, Panda, Chakra, MUI, CSS-in-JS, CSS Modules, and non-CSS renderers with
+                      system tokens. - @astryxdesign/cli
+tokens                Complete reference for color, data visualization, syntax, spacing, size, border, focus, radius,
+                      shadow, motion, and typography tokens. - @astryxdesign/cli
+typography            Font families, geometric type scale, weight, line-height, and semantic text tokens for consistent,
+                      accessible text styling. - @astryxdesign/cli
+visualization         Build theme-aware charts across SVG, Canvas, and configuration-driven renderers, like Recharts,
+                      D3, and Vega-Lite. - @astryxdesign/cli
+
+Topics
+
+author-a-theme    Create, customize, and build a theme: defineTheme, palette generation, token overrides, component
+                  style overrides, custom variants, responsive adaptations, and production builds. - @astryxdesign/cli
+browser-support   What browsers Astryx targets, which modern platform features it depends on, and how to support older
+                  browsers for your own audience. - @astryxdesign/cli
+color             Semantic color tokens for surfaces, text, icons, borders, and status indicators. - @astryxdesign/cli
+elevation         Shadow tokens for visual elevation and inset state rings. - @astryxdesign/cli
+getting-started   Add the design system to your project and start building. - @astryxdesign/cli
+icons             Built-in meanings available in the design system. These adapt to the active theme's icons. -
+                  @astryxdesign/cli
+illustrations     Illustration guidelines for empty states, onboarding flows, and feature highlights. -
+                  @astryxdesign/cli
+is-my-code-good   Check whether a product surface fits its app and uses Astryx well, require evidence for every claim,
+                  and improve it with a repeatable agent review. - @astryxdesign/cli
+motion            Duration and easing tokens for animations and transitions. - @astryxdesign/cli
+principles        Core design principles and rules for building with the design system. - @astryxdesign/cli
+shape             Border radius tokens for consistent component rounding, from sharp corners to full pills. -
+                  @astryxdesign/cli
+spacing           Spacing scale tokens for padding, gap, and margin: the rhythmic foundation of design system layouts. -
+                  @astryxdesign/cli
+styling-overview  How to set up CSS - exact imports for three paths: plain, Tailwind, and StyleX for your own code -
+                  plus the stylesheet each Astryx package ships. - @astryxdesign/cli
+theme             How to use and create themes: see Use a theme for applying themes, and Author a theme for creating and
+                  customizing them. - @astryxdesign/cli
+use-a-theme       Apply a theme to your app: install, import with the CLI, wire the generated module, switch dark mode,
+                  nest themes, and choose runtime or built for production. - @astryxdesign/cli
+use-integrations  Install, discover, and use integration packages that add components, templates, themes, and docs to
+                  your app. - @astryxdesign/cli
+working-with-ai   How to set up AI coding tools to generate correct component code. - @astryxdesign/cli
+
+Usage: pnpm exec astryx docs <topic>                  read a topic
+       pnpm exec astryx docs <topic> --index          list a topic's sections
+       pnpm exec astryx docs <topic> <section>        read one section
+       pnpm exec astryx docs cli/api                  go down the docs tree one level at a time
+       pnpm exec astryx docs cli --depth all          every doc below cli, one line each
+With --json, a topic returns its whole doc; add --index for its section list.
+
+
+######## pnpm exec astryx docs tokens
+All Tokens
+Complete reference for color, data visualization, syntax, spacing, size, border, focus, radius, shadow, motion, and
+typography tokens.
+
+package: @astryxdesign/cli
+
+Use tokens in StyleX code by importing their vars; component props take spacing steps instead (`gap={4}` is
+`--spacing-4`). Never hard-code a color, size, radius, or shadow that a token names.
+
+Token vars in StyleX:
+```tsx
+import * as stylex from '@stylexjs/stylex';
+import {colorVars, spacingVars, sizeVars, radiusVars} from '@astryxdesign/core/theme/tokens.stylex';
+import {dataVars} from '@astryxdesign/core/theme/dataTokens.stylex';
+
+const styles = stylex.create({
+  card: {
+    padding: spacingVars['--spacing-4'],
+    backgroundColor: colorVars['--color-background-surface'],
+    borderRadius: radiusVars['--radius-container'],
+  },
+  series: {
+    color: dataVars['--color-data-categorical-blue'],
+  },
+  button: {
+    height: sizeVars['--size-element-md'],
+  },
+});
+```
+
+- Spacing: --spacing-0 to --spacing-12, plus --spacing-0-5 and --spacing-1-5
+- Text color: --color-text-primary, --color-text-secondary, --color-text-accent; status text --color-text-<status>
+- Surfaces: --color-background-body, --color-background-surface, --color-background-card, --color-background-muted
+- Borders: --color-border, --color-border-emphasized, --color-border-control (the edge of fields and checkbox and radio boxes), --border-width
+- Accent and status fills: --color-accent with --color-on-accent; --color-<status> with --color-on-<status>, where <status> is info, success, warning, or error
+- Radius: --radius-inner, --radius-element, --radius-container, --radius-page, --radius-full
+- Control heights: --size-element-sm, --size-element-md, --size-element-lg
+- Shadow: --shadow-low, --shadow-med, --shadow-high
+- Type: --text-heading-1-size to --text-heading-6-size, --text-body-size, --font-weight-semibold
+- Charts: --color-data-categorical-<color> for each series, where <color> is blue, orange, purple, green, pink, cyan, red, teal, brown, or indigo, from dataVars in @astryxdesign/core/theme/dataTokens.stylex; --color-data-neutral for labels and reference lines
+- Ordered scales and heatmaps: --color-data-<ramp>-1 (lightest) to --color-data-<ramp>-5 (darkest), where <ramp> is blue, shamrock, orange, pink, purple, red, teal, yellow, or gray
+
+Each category below has every token with its default value.
+
+Token Categories
+
+tokens-color        Semantic colors for consistent theming. All colors use light-dark() for automatic mode switching.
+tokens-data         Colors for charts and graphs: one categorical accent per series, a neutral for labels and reference
+                    lines, and sequential ramps from 5 (darkest) to 1 (lightest) for ordered scales and heatmaps. Import
+                    dataVars from @astryxdesign/core/theme/dataTokens.stylex for CSS-capable code. Source compilation
+                    emits the complete 56-variable group when any member is retained and none for an unused graph.
+                    Prebuilt CSS consumers load @astryxdesign/core/astryx.css, which defines the complete group for the
+                    already-compiled dataVars entry.
+tokens-syntax       Code highlighting colors used by CodeBlock. Each defaults to a palette token, so syntax colors
+                    follow the theme; defineTheme({syntax}) sets a syntax theme instead.
+tokens-spacing      Spacing scale used for padding, gap, and margin. Component gap props map spacing steps to these
+                    tokens.
+tokens-size         Control heights for consistent sizing across buttons, inputs, and selectors.
+tokens-border       Border width for card and input borders.
+tokens-focus        The keyboard focus ring, shared by every component that draws one. Override these to restyle focus
+                    across the system.
+tokens-radius       Numeric scale based on a 4dp base unit. Tokens scale with the theme's radius multiplier;
+                    --radius-none and --radius-full are fixed.
+tokens-shadow       Elevation shadows (low to med to high) and inset shadows for input state rings.
+tokens-duration     Motion duration primitives. Three bands: fast (micro-interactions), medium (entrance/exit), slow
+                    (continuous). Min/max variants derive from base × ratio. Of a theme's two `motion` knobs, `tempo`
+                    (0.75-1.5) scales every duration here; `character` leaves durations alone. A duration scale beats
+                    `tempo` for the bands it sets, and explicit `tokens` beat both. `tempo` leaves these unscaled:
+                    finger tracking, momentum, the rubber band, the on-screen keyboard, the press's onset delay, cancel
+                    distance and tap flash, hover-intent delays, gesture thresholds, Spinner's and Skeleton's loops, and
+                    the 200 ms Reduce Motion cap.
+tokens-ease         Easing curves for animations and transitions. Of a theme's two `motion` knobs, `character` sets
+                    `--ease-entrance` and `--ease-move`: `crisp` decelerates without overshoot, `expressive` overshoots
+                    slightly, and at `standard` both equal `--ease-standard`; `--ease-exit` keeps its own curve at every
+                    character. `tempo` leaves curves alone. A duration scale's own fields win over the knobs, and
+                    explicit `tokens` win over everything. No curve here shapes motion that follows a finger or the
+                    system (dragging, momentum, the rubber band, the on-screen keyboard), and the press's clocks,
+                    hover-intent delays and gesture thresholds keep their timing whatever the character.
+tokens-typography   Font family stacks for body, code, and heading text.
+tokens-text-size    Geometric type scale: round(14 × 1.2^step). Base is 14px (--font-size-base).
+tokens-font-weight  Font weight values for body, emphasis, and headings.
+tokens-type-scale   Semantic tokens for headings, body, labels, code, supporting text, and display text. References font
+                    size and weight tokens. Override via typography.scale in defineTheme.
+tokens-usage        How to import and use token variables in StyleX styles.
+
+Open one: pnpm exec astryx docs tokens/<name>
+Up: pnpm exec astryx docs
+
+
+######## pnpm exec astryx docs layout
+Layout
+Build an app layout outside-in: scaffold the regions, structure the content, tune the spacing, then adapt across widths.
+
+package: @astryxdesign/cli
+
+Build a layout outside-in. Settle the shell and its region budgets before any content exists, then work inward.
+Content-first layouts drift into a padded column of cards, because every section ends up inventing its own container.
+
+1. Scaffold: pick the frame and give every fixed region a width budget. AppShell for apps with navigation (SideNav by default; TopNav for a shallow nav over a control-heavy page), Layout with a LayoutPanel in its start or end slot for multi-pane tools, and a plain content column for documents and forms. Data views take the full width of their region; text, forms and lists sit in a column capped by Layout contentWidth (640 for text and forms, 960 for mixed content). A short form keeps its own 640 column even inside a wide template frame or a multi-column grid
+2. Structure: one lead and one primary action per region. Section is the default unit, with no border; records render as rows (Table for columns, List for single lines), never one Card each; Card is for a self-contained widget or a hard boundary. Body copy is plain Text with no props: rank with weight and the secondary color, not smaller text
+3. Spacing: the container owns padding, and children zero their margins. Hold one content line per region and use tokens inside regions (raw px only for structural widths). Tight gaps (gap={1} to {2}) bind; generous gaps (gap={4} to {6}) separate. Pin a header or footer with LayoutHeader and LayoutFooter in Layout's slots
+4. Breakpoints: write down what each region does as width changes. Navigation becomes MobileNav at AppShell's mobileNav breakpoint, a side panel becomes a Dialog or BottomSheet (useMediaQuery), and columns that must reflow use Grid columns={{minWidth, max}}: a number of columns never reflows
+
+A three-region tool frame:
+```tsx
+<AppShell sideNav={<SideNav>{/* nav items */}</SideNav>}>
+  <Layout
+    content={<LayoutContent>{/* table fills its region */}</LayoutContent>}
+    end={<LayoutPanel width={380} hasDivider isScrollable>{/* detail */}</LayoutPanel>}
+  />
+</AppShell>
+```
+
+Each guide below has the rules, examples and checks for one step. This guide decides layout, not component APIs. Run
+`pnpm exec astryx build "<idea>"` to start from the closest template for your app type, and `pnpm exec astryx component
+<Name>` for a component's props.
+
+Guides
+
+scaffold             Pick the shell, budget each region, and choose navigation, before any content exists.
+structure            Rank the content in each region, then pick the weakest container that groups it.
+headers-and-footers  Pin a header or footer while the body scrolls, so the title and commit actions stay reachable.
+side-panels          Add a master-detail side panel that opens on row select instead of navigating away.
+layout-spacing       Hold one content line per region, then tune gaps and density.
+responsive           Decide what each region does as width changes: divide, reveal, resize, or swap.
+
+Open one: pnpm exec astryx docs layout/<name>
+Up: pnpm exec astryx docs
+
+
+######## pnpm exec astryx docs theme
+package: @astryxdesign/cli
+
+# Theming
+
+How to use and create themes: see Use a theme for applying themes, and Author a theme for creating and customizing them.
+
+## Make or change a theme
+
+Make or change a theme in its theme file, never in page code. To change an installed theme, extend it (`extends` in `defineTheme`); to start a new one, `pnpm exec astryx theme template <path>` writes an annotated theme file that explains every field. Build it with `pnpm exec astryx theme build <file>` after every edit. Steps: `pnpm exec astryx docs author-a-theme`.
+
+## Look after each change
+
+After each change, rebuild and look at the app in both color modes, including the states you did not write: a theme change is not done until you have looked. `pnpm exec astryx doctor` checks that every setting of an added local theme shows as written.
+
+## A denser or roomier app
+
+A denser or roomier app is a theme change too, not page code: change the spacing and control-height tokens in the theme (`--spacing-*`, `--size-element-*` in `tokens`), or `padding` on a container in `components`, then rebuild and look again. See `pnpm exec astryx docs layout/layout-spacing`.
+
+## One kind of part
+
+A change to one kind of part (the sidebar, its selected item, the gaps in a form) is a theme change too, not props or styles on one page: style that component in the theme's `components` block (`base`, a `variant:<value>`, a state such as `:hover`), then rebuild. `pnpm exec astryx component <Name> --detail full` lists the public CSS vars a component reads.
+
+## No app yet
+
+A theme shows only inside an app. Make a React app, run `pnpm exec astryx init` in it, scaffold a page with `pnpm exec astryx template <name> <path>`, and wrap the page in the theme. How to use and create themes: see Use a theme for applying themes, and Author a theme for creating and customizing them.
+
+## Share a theme with other teams
+
+To publish a theme so other teams can use it, ship it in a package: the package holds the theme in its themes folder, builds it with `pnpm exec astryx theme build`, and is published like any package. Another team installs the package and runs `pnpm exec astryx theme add <name> --package <package>`. See `pnpm exec astryx docs authoring/building-blocks/themes/add-a-theme`.
+
+## Wrap your app in a theme
+
+Install a theme, import it with the CLI, and wire the generated module once. For the full guide — available themes, integration themes, dark mode, nested themes, and production builds — see `pnpm exec astryx docs use-a-theme`.
+
+Wire the generated module once:
+```tsx
+import {Theme} from '@astryxdesign/core/theme';
+import {themes, defaultThemeSlug} from './astryx-themes';
+
+function App() {
+  return (
+    <Theme theme={themes[defaultThemeSlug]}>
+      <YourApp />
+    </Theme>
+  );
+}
+```
+
+## Create a custom theme
+
+Use `defineTheme` with token overrides, scale configs, and component style overrides. For the full guide — palette generation, extending themes, adaptations, custom variants, and production builds — see `pnpm exec astryx docs author-a-theme`.
+
+Quick start:
+```bash
+pnpm exec astryx theme add stone   # use an existing theme
+pnpm exec astryx theme eject stone # fork its source to customize
+pnpm exec astryx theme build src/themes/stone/stoneTheme.ts
+```
+
+For a new coordinated color system, run `pnpm exec astryx theme palette generate palette.config.json --out palette.generated.ts`. Review and commit the generated palette module and receipt, import its `palette` export, then reference stable stops from semantic tokens. Regenerating an accepted palette updates every mapped token that keeps those references; generation does not rewrite the theme.
+
+Map semantic tokens to generated palette stops:
+```tsx
+import {defineTheme} from '@astryxdesign/core/theme';
+import {palette} from './palette.generated';
+
+const myTheme = defineTheme({
+  name: 'my-theme',
+  tokens: {
+    '--color-background-surface': [
+      palette.neutral.light[100],
+      palette.neutral.dark[15],
+    ],
+  },
+});
+```
+
+## Icon sizes
+
+A theme sets the dimension of each Icon size in its stylesheet: `width` and `height` on `components.icon['size:sm']` (or `xsm`, `md`, `lg`) resize that size's glyph, for semantic icon names and SVG components passed to `Icon` alike. Give the dimension in `px` or `rem`: a semantic icon takes its font size from it, so an `em` value would also grow its box. A size the theme leaves alone stays 12, 16, 20, or 24px at a 16px root (`xsm`, `sm`, `md`, `lg`) and scales with the root font size; `rem` keeps that scaling. The four size names are fixed.
+
+Set Icon size dimensions:
+```tsx
+const brandTheme = defineTheme({
+  name: 'brand',
+  components: {
+    icon: {
+      'size:sm': {width: '1.125rem', height: '1.125rem'},
+      'size:lg': {width: '1.75rem', height: '1.75rem'},
+    },
+  },
+});
+```
+
+## Dark mode
+
+Light, dark, and system modes: `pnpm exec astryx docs use-a-theme`.
+
+Light/dark tuple:
+```tsx
+'--color-accent': ['#0064E0', '#2694FE'],
+//                   ^light     ^dark
+```
+
+## Integration themes
+
+Install an integration and Astryx discovers its themes automatically. Import one with `pnpm exec astryx theme add <name> --package <integration>`. Use `theme eject` only for an independent source fork. For the full walkthrough, see `pnpm exec astryx docs use-a-theme`.
+
+Read one section: pnpm exec astryx docs theme <section>
+List its sections: pnpm exec astryx docs theme --index
+Up: pnpm exec astryx docs guides
+Previous: pnpm exec astryx docs styling-overview
+Next: pnpm exec astryx docs use-a-theme
+
+
+######## pnpm exec astryx search "bottom navigation"
+Results for "bottom navigation" (20 of 165)
+
+name:        useMenuPress
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/hooks
+description: The press model of macOS and iOS menus, for any pointer: the row under the pointer when it is RELEASED is the row that acts, the highlight follows the pointer while it is held, a mouse opens the menu on press and can drag straight into it, and a finger or a pen opens it while still down: as it presses with no delay given, picking a row only after moving 10 px, or else once it is held for the delay.
+command:     pnpm exec astryx hook useMenuPress
+
+name:        BottomSheet
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/BottomSheet
+description: A mobile touch surface for filters, actions, forms, and detail views that should rise from the bottom of the viewport.
+command:     pnpm exec astryx component BottomSheet
+
+name:        BottomSheetSwitcher
+domain:      component
+package:     @astryxdesign/core
+deprecated:  use BottomSheet: Write each step as its own BottomSheet with isOpen, controlled by one state value that names the open step; moving on from inside the open step replaces it in place (see BottomSheet, Replacing a sheet). BottomSheetSwitcher keeps working until a future minor release removes it.
+import:      @astryxdesign/core/BottomSheet
+description: Deprecated: write each step as its own BottomSheet with isOpen, controlled by one state value that names the open step.
+command:     pnpm exec astryx component BottomSheetSwitcher
+
+name:        Outline
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Outline
+description: A table-of-contents sidebar for documentation pages, help centers, wikis, and long settings pages.
+command:     pnpm exec astryx component Outline
+
+name:        useAppShellMobile
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/AppShell
+description: Hook for reading and controlling AppShell mobile navigation state from descendants of AppShell.
+command:     pnpm exec astryx hook useAppShellMobile
+
+name:        useOutlineFromDOM
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Outline
+description: Builds outline items from the headings already in the page.
+command:     pnpm exec astryx hook useOutlineFromDOM
+
+name:        useOutlineFromMarkdown
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Outline
+description: Extracts the headings of a Markdown string for an Outline next to the rendered document.
+command:     pnpm exec astryx hook useOutlineFromMarkdown
+
+name:        BottomSheetHeights
+domain:      template
+package:     @astryxdesign/core
+displayName: Bottom Sheet - Height variants
+kind:        block
+description: Compares hug, capped, and tall starting heights for different amounts of content.
+command:     pnpm exec astryx template BottomSheetHeights --type block
+
+name:        BottomSheetMobileKeyboard
+domain:      template
+package:     @astryxdesign/core
+displayName: Bottom Sheet - Mobile keyboard
+kind:        block
+description: Uses a tall, scrollable form that keeps focused controls visible above the mobile keyboard.
+command:     pnpm exec astryx template BottomSheetMobileKeyboard --type block
+
+name:        BottomSheetNoScrim
+domain:      template
+package:     @astryxdesign/core
+displayName: Bottom Sheet - No scrim
+kind:        block
+description: Keeps the page visible and interactive behind a non-modal bottom sheet.
+command:     pnpm exec astryx template BottomSheetNoScrim --type block
+
+name:        BottomSheetShowcase
+domain:      template
+package:     @astryxdesign/core
+displayName: Bottom Sheet
+kind:        block
+description: A mobile filter surface that rises from the bottom edge.
+command:     pnpm exec astryx template BottomSheetShowcase --type block
+
+name:        BottomSheetSnapPoints
+domain:      template
+package:     @astryxdesign/core
+displayName: Bottom Sheet - Snap points
+kind:        block
+description: Drag-to-resize stops: a half-height working surface, and a peek that slides away and thins the scrim.
+command:     pnpm exec astryx template BottomSheetSnapPoints --type block
+
+name:        BottomSheetSwitcherReviewFlow
+domain:      template
+package:     @astryxdesign/core
+displayName: Bottom Sheet - Review flow
+kind:        block
+description: A two-step form flow of two standalone sheets driven by one state value: Continue replaces the review step with the confirmation in place, and Back returns.
+command:     pnpm exec astryx template BottomSheetSwitcherReviewFlow --type block
+
+name:        BottomSheetSwitcherShowcase
+domain:      template
+package:     @astryxdesign/core
+displayName: Bottom Sheet - Multi-step flow
+kind:        block
+description: A three-step flow of standalone sheets of different heights, driven by one state value: moving on replaces the open step in place.
+command:     pnpm exec astryx template BottomSheetSwitcherShowcase --type block
+
+name:        DialogAdaptivePresentation
+domain:      template
+package:     @astryxdesign/core
+displayName: Dialog - Adaptive presentation
+kind:        block
+description: Opt-in recipe for an AdaptiveDialog wrapper: Dialog remains the default everywhere, while touchPresentation="bottom-sheet" switches only at lg and below when pointer is coarse and hover is unavailable.
+command:     pnpm exec astryx template DialogAdaptivePresentation --type block
+
+name:        PopoverBottomSheetAlternative
+domain:      template
+package:     @astryxdesign/core
+displayName: Popover - Bottom Sheet Alternative
+kind:        block
+description: Opt-in BottomSheet alternative for compact touch surfaces where actions should use a modal presentation anchored to the bottom edge.
+command:     pnpm exec astryx template PopoverBottomSheetAlternative --type block
+
+name:        ContextMenu
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/ContextMenu
+description: A right-click context menu that appears at the cursor position.
+command:     pnpm exec astryx component ContextMenu
+
+name:        Drawer
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Drawer
+description: A side panel that floats above page content for inspectors and detail views: the "click a table row, see its details" pattern.
+command:     pnpm exec astryx component Drawer
+
+name:        DropdownMenu
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/DropdownMenu
+description: A dropdown menu that displays a list of actionable items in a popup triggered by a button.
+command:     pnpm exec astryx component DropdownMenu
+
+name:        List
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/List
+description: A vertical collection of items with consistent spacing, dividers, and optional markers.
+command:     pnpm exec astryx component List
+
+More in packages you could add: pnpm exec astryx discover 'bottom navigation'
+
+
+######## pnpm exec astryx search "bottom sheet drawer"
+Results for "bottom sheet drawer" (20 of 79)
+
+name:        BottomSheet
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/BottomSheet
+description: A mobile touch surface for filters, actions, forms, and detail views that should rise from the bottom of the viewport.
+command:     pnpm exec astryx component BottomSheet
+
+name:        BottomSheetSwitcher
+domain:      component
+package:     @astryxdesign/core
+deprecated:  use BottomSheet: Write each step as its own BottomSheet with isOpen, controlled by one state value that names the open step; moving on from inside the open step replaces it in place (see BottomSheet, Replacing a sheet). BottomSheetSwitcher keeps working until a future minor release removes it.
+import:      @astryxdesign/core/BottomSheet
+description: Deprecated: write each step as its own BottomSheet with isOpen, controlled by one state value that names the open step.
+command:     pnpm exec astryx component BottomSheetSwitcher
+
+name:        Drawer
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Drawer
+description: A side panel that floats above page content for inspectors and detail views: the "click a table row, see its details" pattern.
+command:     pnpm exec astryx component Drawer
+
+name:        BottomSheetNoScrim
+domain:      template
+package:     @astryxdesign/core
+displayName: Bottom Sheet - No scrim
+kind:        block
+description: Keeps the page visible and interactive behind a non-modal bottom sheet.
+command:     pnpm exec astryx template BottomSheetNoScrim --type block
+
+name:        BottomSheetSwitcherReviewFlow
+domain:      template
+package:     @astryxdesign/core
+displayName: Bottom Sheet - Review flow
+kind:        block
+description: A two-step form flow of two standalone sheets driven by one state value: Continue replaces the review step with the confirmation in place, and Back returns.
+command:     pnpm exec astryx template BottomSheetSwitcherReviewFlow --type block
+
+name:        BottomSheetSwitcherShowcase
+domain:      template
+package:     @astryxdesign/core
+displayName: Bottom Sheet - Multi-step flow
+kind:        block
+description: A three-step flow of standalone sheets of different heights, driven by one state value: moving on replaces the open step in place.
+command:     pnpm exec astryx template BottomSheetSwitcherShowcase --type block
+
+name:        DialogAdaptivePresentation
+domain:      template
+package:     @astryxdesign/core
+displayName: Dialog - Adaptive presentation
+kind:        block
+description: Opt-in recipe for an AdaptiveDialog wrapper: Dialog remains the default everywhere, while touchPresentation="bottom-sheet" switches only at lg and below when pointer is coarse and hover is unavailable.
+command:     pnpm exec astryx template DialogAdaptivePresentation --type block
+
+name:        MobileNav
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/MobileNav
+description: A slide-out drawer for mobile navigation.
+command:     pnpm exec astryx component MobileNav
+
+name:        DrawerForm
+domain:      template
+package:     @astryxdesign/core
+displayName: Edit form with footer actions
+kind:        block
+description: Compose a Layout with DrawerHeader, the fields in LayoutContent, and Cancel and Save in a pinned LayoutFooter.
+command:     pnpm exec astryx template DrawerForm --type block
+
+name:        DrawerHeaderSubtitleEndContent
+domain:      template
+package:     @astryxdesign/core
+displayName: With subtitle and end content
+kind:        block
+description: Add a subtitle under the title and put a status, such as a Badge, in endContent.
+command:     pnpm exec astryx template DrawerHeaderSubtitleEndContent --type block
+
+name:        DrawerHeaderWithCloseButton
+domain:      template
+package:     @astryxdesign/core
+displayName: With close button
+kind:        block
+description: Pass onOpenChange to render a close button that calls it with false.
+command:     pnpm exec astryx template DrawerHeaderWithCloseButton --type block
+
+name:        DrawerScrim
+domain:      template
+package:     @astryxdesign/core
+displayName: Modal or non-modal (hasScrim)
+kind:        block
+description: The default modal drawer dims the page, traps focus, and closes on a scrim click.
+command:     pnpm exec astryx template DrawerScrim --type block
+
+name:        DrawerShowcase
+domain:      template
+package:     @astryxdesign/core
+displayName: Basic
+kind:        block
+description: Open a modal drawer from a single trigger.
+command:     pnpm exec astryx template DrawerShowcase --type block
+
+name:        DrawerStart
+domain:      template
+package:     @astryxdesign/core
+displayName: Slide in from the start edge
+kind:        block
+description: Set side="start" to open from the inline start edge: left in LTR and right in RTL.
+command:     pnpm exec astryx template DrawerStart --type block
+
+name:        DrawerWidths
+domain:      template
+package:     @astryxdesign/core
+displayName: Width budget: pixels or any CSS length
+kind:        block
+description: Compare a numeric pixel width with rem and percentage lengths.
+command:     pnpm exec astryx template DrawerWidths --type block
+
+name:        useAppShellMobile
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/AppShell
+description: Hook for reading and controlling AppShell mobile navigation state from descendants of AppShell.
+command:     pnpm exec astryx hook useAppShellMobile
+
+name:        DrawerHeaderShowcase
+domain:      template
+package:     @astryxdesign/core
+displayName: DrawerHeader
+kind:        block
+description: DrawerHeader provides a structured header for drawers with slots for title, subtitle, close button, and optional start or end content.
+command:     pnpm exec astryx template DrawerHeaderShowcase --type block
+
+name:        BottomSheetHeights
+domain:      template
+package:     @astryxdesign/core
+displayName: Bottom Sheet - Height variants
+kind:        block
+description: Compares hug, capped, and tall starting heights for different amounts of content.
+command:     pnpm exec astryx template BottomSheetHeights --type block
+
+name:        BottomSheetMobileKeyboard
+domain:      template
+package:     @astryxdesign/core
+displayName: Bottom Sheet - Mobile keyboard
+kind:        block
+description: Uses a tall, scrollable form that keeps focused controls visible above the mobile keyboard.
+command:     pnpm exec astryx template BottomSheetMobileKeyboard --type block
+
+name:        BottomSheetShowcase
+domain:      template
+package:     @astryxdesign/core
+displayName: Bottom Sheet
+kind:        block
+description: A mobile filter surface that rises from the bottom edge.
+command:     pnpm exec astryx template BottomSheetShowcase --type block
+
+More in packages you could add: pnpm exec astryx discover 'bottom sheet drawer'
+
+
+######## pnpm exec astryx search "date picker calendar"
+Results for "date picker calendar" (20 of 83)
+
+name:        Calendar
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Calendar
+description: Calendar lets the user pick a date or date range from a month grid.
+command:     pnpm exec astryx component Calendar
+
+name:        DateInput
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/DateInput
+description: DateInput lets the user type or pick a date from a calendar popover.
+command:     pnpm exec astryx component DateInput
+
+name:        DateTimeInput
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/DateTimeInput
+description: DateTimeInput combines date and time selection in one field.
+command:     pnpm exec astryx component DateTimeInput
+
+name:        useCalendarDays
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Calendar
+description: Builds the day grid for one month: every date to show, including the previous and next months' days that fill the first and last weeks, grouped into weeks, plus localized weekday header names that start on weekStartsOn.
+command:     pnpm exec astryx hook useCalendarDays
+
+name:        useCalendarConstraints
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Calendar
+description: Provides date constraint validation for calendar views and custom range pickers.
+command:     pnpm exec astryx hook useCalendarConstraints
+
+name:        calendars
+domain:      doc
+package:     @astryxdesign/cli
+title:       Calendars
+description: Show dates in the Persian, Hebrew, Hijri, Buddhist, Japanese, Chinese, Dangi, and other calendars while values stay Gregorian ISO dates.
+command:     pnpm exec astryx docs calendars
+parent:      pnpm exec astryx docs
+
+name:        DateRangeInput
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/DateRangeInput
+description: DateRangeInput lets users select a start and end date from a dual-month calendar popover.
+command:     pnpm exec astryx component DateRangeInput
+
+name:        useCalendarNavigation
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Calendar
+description: Manages visible month state and pagination for calendar components.
+command:     pnpm exec astryx hook useCalendarNavigation
+
+name:        CalendarConstraints
+domain:      template
+package:     @astryxdesign/core
+displayName: Calendar - Constraints
+kind:        block
+description: Limit which dates can be selected using min/max bounds and custom rules like weekdays only.
+command:     pnpm exec astryx template CalendarConstraints --type block
+
+name:        CalendarRangeWithValue
+domain:      template
+package:     @astryxdesign/core
+displayName: Calendar - Range
+kind:        block
+description: Pick a start and end date with the range highlighted between them.
+command:     pnpm exec astryx template CalendarRangeWithValue --type block
+
+name:        CalendarShowcase
+domain:      template
+package:     @astryxdesign/core
+displayName: Calendar
+kind:        block
+description: An interactive single-date calendar with a selected date.
+command:     pnpm exec astryx template CalendarShowcase --type block
+
+name:        CalendarSingle
+domain:      template
+package:     @astryxdesign/core
+displayName: Calendar - Single
+kind:        block
+description: Pick one date from a month grid.
+command:     pnpm exec astryx template CalendarSingle --type block
+
+name:        InternationalizationProvider04Calendar
+domain:      template
+package:     @astryxdesign/core
+displayName: Show Calendar and DateInput in another calendar
+kind:        block
+description: Set the `calendar` prop and the `Calendar` and `DateInput` inside the provider show that calendar system.
+command:     pnpm exec astryx template InternationalizationProvider04Calendar --type block
+
+name:        TimeInput
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/TimeInput
+description: TimeInput uses a browser/OS time picker on coarse pointers by default and Astryx's typed field on fine pointers.
+command:     pnpm exec astryx component TimeInput
+
+name:        ComplexSelector
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/ComplexSelector
+description: Use ComplexSelector when a selection needs richer custom content than a Selector option row.
+command:     pnpm exec astryx component ComplexSelector
+
+name:        MultiSelector
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/MultiSelector
+description: A checkbox dropdown for selecting multiple values from a list.
+command:     pnpm exec astryx component MultiSelector
+
+name:        Selector
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Selector
+description: A dropdown selector for choosing a single value from a list of options.
+command:     pnpm exec astryx component Selector
+
+name:        Typeahead
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Typeahead
+description: A searchable input for selecting a single item from a large or dynamic dataset.
+command:     pnpm exec astryx component Typeahead
+
+name:        Timestamp
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Timestamp
+description: Timestamp formats a date or time value into human-readable text.
+command:     pnpm exec astryx component Timestamp
+
+name:        useGridFocus
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/hooks
+description: Manages keyboard navigation within a 2D grid following the WAI-ARIA grid pattern.
+command:     pnpm exec astryx hook useGridFocus
+
+More in packages you could add: pnpm exec astryx discover 'date picker calendar'
+
+
+######## pnpm exec astryx search "selectable chip time slot"
+Results for "selectable chip time slot" (20 of 168)
+
+name:        Timer
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Timer
+description: Displays a standardized elapsed duration for active work without scheduling a React render on every tick.
+command:     pnpm exec astryx component Timer
+
+name:        SelectableCardMulti
+domain:      template
+package:     @astryxdesign/core
+displayName: SelectableCardMulti
+kind:        block
+description: Multi-select tag picker using color variant selectable cards with color-matched selection borders.
+command:     pnpm exec astryx template SelectableCardMulti --type block
+
+name:        SelectableCard
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/SelectableCard
+description: A card that toggles between selected and unselected states with an accent border.
+command:     pnpm exec astryx component SelectableCard
+
+name:        TimerFormats
+domain:      template
+package:     @astryxdesign/core
+displayName: Timer - Formats
+kind:        block
+description: Elapsed compact units and stopwatch clock notation shown from the same start time.
+command:     pnpm exec astryx template TimerFormats --type block
+
+name:        TimerInline
+domain:      template
+package:     @astryxdesign/core
+displayName: Timer - Inline
+kind:        block
+description: A Timer composed into status copy while inheriting the surrounding typography.
+command:     pnpm exec astryx template TimerInline --type block
+
+name:        SelectableCardElevated
+domain:      template
+package:     @astryxdesign/core
+displayName: SelectableCard - Elevated
+kind:        block
+description: Raised selectable cards with `elevation="low"`, each toggling on its own.
+command:     pnpm exec astryx template SelectableCardElevated --type block
+
+name:        SelectableCardShowcase
+domain:      template
+package:     @astryxdesign/core
+displayName: SelectableCard
+kind:        block
+description: An add-on picker where several options can be on at once: each card is a checkbox that toggles on its own, and a selected card shows an accent ring.
+command:     pnpm exec astryx template SelectableCardShowcase --type block
+
+name:        TimerShowcase
+domain:      template
+package:     @astryxdesign/core
+displayName: Timer
+kind:        block
+command:     pnpm exec astryx template TimerShowcase --type block
+
+name:        TimerTypography
+domain:      template
+package:     @astryxdesign/core
+displayName: Timer - Typography
+kind:        block
+description: Timer using its Timestamp-matched default typography and an emphasized override.
+command:     pnpm exec astryx template TimerTypography --type block
+
+name:        Badge
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Badge
+description: Badge highlights a status or category at a glance.
+command:     pnpm exec astryx component Badge
+
+name:        Token
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Token
+description: Token is a small, inline element for representing discrete pieces of associated data, like tags, categories, or selections.
+command:     pnpm exec astryx component Token
+
+name:        TimeInput
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/TimeInput
+description: TimeInput uses a browser/OS time picker on coarse pointers by default and Astryx's typed field on fine pointers.
+command:     pnpm exec astryx component TimeInput
+
+name:        Timestamp
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Timestamp
+description: Timestamp formats a date or time value into human-readable text.
+command:     pnpm exec astryx component Timestamp
+
+name:        Tokenizer
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Tokenizer
+description: Tokenizer is a multi-select input that lets users search, select, and manage multiple items displayed as removable chips.
+command:     pnpm exec astryx component Tokenizer
+
+name:        authoring/building-blocks/docs/sections-and-placement
+section:     fix-a-failed-placement
+domain:      doc
+package:     @astryxdesign/cli
+title:       Authoring › Building Blocks › Docs › Sections and placement › Fix a failed placement
+description: A failed `placement` hides the doc: it gets no route and does not show in the docs list.
+command:     pnpm exec astryx docs authoring/building-blocks/docs/sections-and-placement fix-a-failed-placement
+parent:      pnpm exec astryx docs authoring/building-blocks/docs/sections-and-placement --index
+
+name:        ChatComposerDrawer
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Chat
+description: Use ChatComposerDrawer in the ChatComposer drawer slot for supplementary content such as attachments, context chips, or previews.
+command:     pnpm exec astryx component ChatComposerDrawer
+
+name:        authoring/field-reference
+section:     reference-doc
+domain:      doc
+package:     @astryxdesign/cli
+title:       Authoring › Field reference › ReferenceDoc
+description: The doc-type for a reference/topic doc: tokens, principles, theming, patterns, accessibility, migration guides.
+command:     pnpm exec astryx docs authoring/field-reference reference-doc
+parent:      pnpm exec astryx docs authoring/field-reference --index
+
+name:        layout/scaffold
+section:     shell
+domain:      doc
+package:     @astryxdesign/cli
+title:       Layout › Scaffold › Shell
+description: Pick the shell and budget its regions before any content exists.
+command:     pnpm exec astryx docs layout/scaffold shell
+parent:      pnpm exec astryx docs layout/scaffold --index
+
+name:        DateTimeInput
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/DateTimeInput
+description: DateTimeInput combines date and time selection in one field.
+command:     pnpm exec astryx component DateTimeInput
+
+name:        TableSelectableTable
+domain:      template
+package:     @astryxdesign/core
+displayName: Table - Row Selection
+kind:        block
+description: Table with row selection checkboxes and a select-all header checkbox.
+command:     pnpm exec astryx template TableSelectableTable --type block
+
+More in packages you could add: pnpm exec astryx discover 'selectable chip time slot'
+
+
+######## pnpm exec astryx search "image hero cover"
+Results for "image hero cover" (20 of 121)
+
+name:        centered-hero
+domain:      template
+package:     @astryxdesign/core
+displayName: Centered Hero
+kind:        page
+description: Symmetrical centered stack (headline, short blurb, paired call-to-action buttons) resting on one wide full-bleed picture, with nothing on either flank competing.
+command:     pnpm exec astryx template centered-hero --type page
+
+name:        gallery-hero
+domain:      template
+package:     @astryxdesign/core
+displayName: Gallery Hero
+kind:        page
+description: Centered stack (headline, short blurb, call-to-action buttons) resolving into a multi-image photo grid rather than one wide full-bleed picture, so the imagery reads as a set.
+command:     pnpm exec astryx template gallery-hero --type page
+
+name:        side-gallery
+domain:      template
+package:     @astryxdesign/core
+displayName: Side Gallery
+kind:        page
+description: Asymmetric split section: a copy column of headline, supporting text, and links held against a clustered image collage opposite.
+command:     pnpm exec astryx template side-gallery --type page
+
+name:        Lightbox
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Lightbox
+description: A fullscreen overlay for viewing images and videos at full resolution.
+command:     pnpm exec astryx component Lightbox
+
+name:        Overlay
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Overlay
+description: Overlay layers action or supporting content over media, cards, video, or other bounded surfaces with an optional scrim and reveal behavior.
+command:     pnpm exec astryx component Overlay
+
+name:        Thumbnail
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Thumbnail
+description: Thumbnail displays a compact, square preview of an image attachment.
+command:     pnpm exec astryx component Thumbnail
+
+name:        useImageMode
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/hooks
+description: Detects whether an image is predominantly dark or light by sampling pixels via OffscreenCanvas.
+command:     pnpm exec astryx hook useImageMode
+
+name:        useLightbox
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Lightbox
+description: State management and accessible trigger wiring for Lightbox.
+command:     pnpm exec astryx hook useLightbox
+
+name:        Avatar
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Avatar
+description: Avatar represents a person or team with a profile photo, initials, or a default icon.
+command:     pnpm exec astryx component Avatar
+
+name:        Carousel
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Carousel
+description: Carousel scrolls a row of items horizontally when they overflow the available width.
+command:     pnpm exec astryx component Carousel
+
+name:        ai-chat-landing
+domain:      template
+package:     @astryxdesign/core
+displayName: AI Chat Landing
+kind:        page
+description: Zero-state entry surface centered on a single composer with suggestion chips instead of history, sized for the moment before any content exists.
+command:     pnpm exec astryx template ai-chat-landing --type page
+
+name:        AppShellWithBanner
+domain:      template
+package:     @astryxdesign/core
+displayName: AppShell - With Banner
+kind:        block
+description: Full layout with TopNav, SideNav, and a dismissable info banner between the nav and content.
+command:     pnpm exec astryx template AppShellWithBanner --type block
+
+name:        BannerCollapsibleContent
+domain:      template
+package:     @astryxdesign/core
+displayName: Banner - Collapsible
+kind:        block
+description: Combine an action button, dismiss control, and a collapsible detail area in one banner.
+command:     pnpm exec astryx template BannerCollapsibleContent --type block
+
+name:        BannerDismissable
+domain:      template
+package:     @astryxdesign/core
+displayName: Banner - Dismiss
+kind:        block
+description: Let the user close a banner after reading it.
+command:     pnpm exec astryx template BannerDismissable --type block
+
+name:        BannerFloating
+domain:      template
+package:     @astryxdesign/core
+displayName: Banner - Floating
+kind:        block
+description: A floating banner raised with `elevation="med"`.
+command:     pnpm exec astryx template BannerFloating --type block
+
+name:        BannerSectionVariant
+domain:      template
+package:     @astryxdesign/core
+displayName: Banner - Full Width
+kind:        block
+description: A full-width banner with no border radius for page-level notifications.
+command:     pnpm exec astryx template BannerSectionVariant --type block
+
+name:        BannerShowcase
+domain:      template
+package:     @astryxdesign/core
+displayName: Banner - Statuses
+kind:        block
+description: All four status banners stacked: info, success, warning, and error.
+command:     pnpm exec astryx template BannerShowcase --type block
+
+name:        BannerStatuses
+domain:      template
+package:     @astryxdesign/core
+displayName: Banner - Statuses
+kind:        block
+description: All 4 banner statuses: info, success, warning, and error.
+command:     pnpm exec astryx template BannerStatuses --type block
+
+name:        BannerWithActionButton
+domain:      template
+package:     @astryxdesign/core
+displayName: Banner - Action
+kind:        block
+description: Add a button to a banner so the user can act on the message.
+command:     pnpm exec astryx template BannerWithActionButton --type block
+
+name:        StepperCustomContent
+domain:      template
+package:     @astryxdesign/core
+displayName: Stepper - Custom Content
+kind:        block
+description: A vertical stepper where each step owns a slice of the page.
+command:     pnpm exec astryx template StepperCustomContent --type block
+
+More in packages you could add: pnpm exec astryx discover 'image hero cover'
+
+
+######## pnpm exec astryx search "skeleton loading"
+Results for "skeleton loading" (20 of 140)
+
+name:        Skeleton
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Skeleton
+description: A pulsing placeholder that previews the shape of content while it loads.
+command:     pnpm exec astryx component Skeleton
+
+name:        AspectRatioWithSkeleton
+domain:      template
+package:     @astryxdesign/core
+displayName: AspectRatio - Loading Skeleton
+kind:        block
+description: Aspect ratio container with a skeleton loading placeholder.
+command:     pnpm exec astryx template AspectRatioWithSkeleton --type block
+
+name:        SkeletonShowcase
+domain:      template
+package:     @astryxdesign/core
+displayName: Skeleton
+kind:        block
+description: A skeleton loading placeholder.
+command:     pnpm exec astryx template SkeletonShowcase --type block
+
+name:        Spinner
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Spinner
+description: An animated loading indicator for processes with unknown duration, such as data fetching or form submission.
+command:     pnpm exec astryx component Spinner
+
+name:        Thumbnail
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Thumbnail
+description: Thumbnail displays a compact, square preview of an image attachment.
+command:     pnpm exec astryx component Thumbnail
+
+name:        SkeletonCardSkeleton
+domain:      template
+package:     @astryxdesign/core
+displayName: Skeleton - Card Loading
+kind:        block
+description: Card skeleton with avatar, name, and content lines.
+command:     pnpm exec astryx template SkeletonCardSkeleton --type block
+
+name:        SkeletonStaggeredList
+domain:      template
+package:     @astryxdesign/core
+displayName: Skeleton - Staggered List
+kind:        block
+description: Staggered skeleton lines with varying widths.
+command:     pnpm exec astryx template SkeletonStaggeredList --type block
+
+name:        Button
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Button
+description: Button triggers an action when clicked.
+command:     pnpm exec astryx component Button
+
+name:        ProgressBar
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/ProgressBar
+description: A horizontal bar showing the completion progress of a task.
+command:     pnpm exec astryx component ProgressBar
+
+name:        Timer
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Timer
+description: Displays a standardized elapsed duration for active work without scheduling a React render on every tick.
+command:     pnpm exec astryx component Timer
+
+name:        SkeletonTableRowSkeleton
+domain:      template
+package:     @astryxdesign/core
+displayName: Skeleton - Table Rows
+kind:        block
+description: Table skeleton with staggered column widths.
+command:     pnpm exec astryx template SkeletonTableRowSkeleton --type block
+
+name:        cli/api/functions/template
+domain:      doc
+package:     @astryxdesign/cli
+title:       Astryx CLI › API › Functions › template()
+description: List, inspect, or scaffold page and block templates.
+command:     pnpm exec astryx docs cli/api/functions/template
+parent:      pnpm exec astryx docs cli/api/functions
+
+name:        cli/api/enums/response-types
+domain:      doc
+package:     @astryxdesign/cli
+title:       Astryx CLI › API › Enums › Response Types
+description: The `type` discriminant present on every --json success envelope.
+command:     pnpm exec astryx docs cli/api/enums/response-types
+parent:      pnpm exec astryx docs cli/api/enums
+
+name:        cli/commands/template
+domain:      doc
+package:     @astryxdesign/cli
+title:       Astryx CLI › Commands › astryx template
+description: List, show, or scaffold page and block templates
+command:     pnpm exec astryx docs cli/commands/template
+parent:      pnpm exec astryx docs cli/commands
+
+name:        cli/api/enums/error-codes
+domain:      doc
+package:     @astryxdesign/cli
+title:       Astryx CLI › API › Enums › Error Codes
+description: Stable, append-only machine-readable error codes on the --json error envelope (envelope.code).
+command:     pnpm exec astryx docs cli/api/enums/error-codes
+parent:      pnpm exec astryx docs cli/api/enums
+
+name:        cli/api/functions/theme-build
+domain:      doc
+package:     @astryxdesign/cli
+title:       Astryx CLI › API › Functions › themeBuild()
+description: Compile a defineTheme() file to scoped CSS, a JS module, and type declarations, or check committed outputs for drift in CI.
+command:     pnpm exec astryx docs cli/api/functions/theme-build
+parent:      pnpm exec astryx docs cli/api/functions
+
+name:        ThumbnailStates
+domain:      template
+package:     @astryxdesign/core
+displayName: Thumbnail - States
+kind:        block
+description: All visual states side by side: image loaded, placeholder, skeleton loading, and upload overlay.
+command:     pnpm exec astryx template ThumbnailStates --type block
+
+name:        Center
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Center
+description: Center aligns content to the middle of its container.
+command:     pnpm exec astryx component Center
+
+name:        Switch
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Switch
+description: A toggle control for on/off states that take effect immediately.
+command:     pnpm exec astryx component Switch
+
+name:        createReorderable
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core
+description: Makes a collection's rows reorderable.
+command:     pnpm exec astryx hook createReorderable
+
+More in packages you could add: pnpm exec astryx discover 'skeleton loading'
+
+
+######## pnpm exec astryx search "empty state"
+Results for "empty state" (20 of 207)
+
+name:        EmptyState
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/EmptyState
+description: EmptyState shows a placeholder when a content area has no data.
+command:     pnpm exec astryx component EmptyState
+
+name:        illustrations
+domain:      doc
+package:     @astryxdesign/cli
+title:       Foundations › Illustrations
+description: Illustration guidelines for empty states, onboarding flows, and feature highlights.
+command:     pnpm exec astryx docs illustrations --index
+parent:      pnpm exec astryx docs foundations
+
+name:        EmptyStateActions
+domain:      template
+package:     @astryxdesign/core
+displayName: EmptyState - Actions
+kind:        block
+description: Full empty state with icon, message, and action buttons.
+command:     pnpm exec astryx template EmptyStateActions --type block
+
+name:        EmptyStateCompact
+domain:      template
+package:     @astryxdesign/core
+displayName: EmptyState - Compact
+kind:        block
+description: Smaller empty state with reduced spacing for constrained areas.
+command:     pnpm exec astryx template EmptyStateCompact --type block
+
+name:        EmptyStateContainer
+domain:      template
+package:     @astryxdesign/core
+displayName: EmptyState - Container
+kind:        block
+description: Empty state wrapped in a Card for first-time setup or onboarding.
+command:     pnpm exec astryx template EmptyStateContainer --type block
+
+name:        EmptyStateShowcase
+domain:      template
+package:     @astryxdesign/core
+displayName: EmptyState
+kind:        block
+description: A no-results empty state with an icon, descriptive message, and a call-to-action button.
+command:     pnpm exec astryx template EmptyStateShowcase --type block
+
+name:        ToolbarTableFilter
+domain:      template
+package:     @astryxdesign/core
+displayName: Toolbar - Table Filter
+kind:        block
+description: Filter bar above a table: a search box leads the row, each field beside it is a closed trigger that doubles as its own filter chip - the bare field name unset, the whole clause once set - and the clauses fold from the end into a count as the row narrows, followed by a live result count, a clear all, and a column picker.
+command:     pnpm exec astryx template ToolbarTableFilter --type block
+
+name:        illustrations
+section:     placement
+domain:      doc
+package:     @astryxdesign/cli
+title:       Foundations › Illustrations › Placement
+description: For an empty state, pass the illustration to the `icon` slot of `EmptyState`, which centers it above the title and description.
+command:     pnpm exec astryx docs illustrations placement
+parent:      pnpm exec astryx docs illustrations --index
+
+name:        layout/side-panels
+domain:      doc
+package:     @astryxdesign/cli
+title:       Layout › Side panels
+description: Add a master-detail side panel that opens on row select instead of navigating away.
+command:     pnpm exec astryx docs layout/side-panels
+parent:      pnpm exec astryx docs layout
+
+name:        cli/api/functions/theme-targets
+domain:      doc
+package:     @astryxdesign/cli
+title:       Astryx CLI › API › Functions › themeTargets()
+description: List every component theming target a theme can override.
+command:     pnpm exec astryx docs cli/api/functions/theme-targets
+parent:      pnpm exec astryx docs cli/api/functions
+
+name:        CommandPaletteEmpty
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/CommandPalette
+description: Empty state display for the results area.
+command:     pnpm exec astryx component CommandPaletteEmpty
+
+name:        useTableSortableState
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Table
+description: Owns a Table's sort state and sorts the rows locally, as a convenience layer over useTableSortable.
+command:     pnpm exec astryx hook useTableSortableState
+
+name:        author-a-theme
+section:     component-style-overrides
+domain:      doc
+package:     @astryxdesign/cli
+title:       Guides › Author a theme › Component Style Overrides
+description: The `components` field in defineTheme uses semantic component keys and style keys, not raw CSS selectors.
+command:     pnpm exec astryx docs author-a-theme component-style-overrides
+parent:      pnpm exec astryx docs author-a-theme --index
+
+name:        global/reference
+domain:      doc
+package:     @astryxdesign/cli
+title:       Global mode › Global mode reference
+description: Every folder global mode uses on each system, the environment variables it reads, the JSON fields it adds, its error codes, and a short glossary.
+command:     pnpm exec astryx docs global/reference --index
+parent:      pnpm exec astryx docs global
+
+name:        global/updates
+section:     turn-off
+domain:      doc
+package:     @astryxdesign/cli
+title:       Global mode › Updates and notices › Turn it off
+description: No notice prints with `--json`, after a failed command, when the `CI` environment variable is set, or when `NO_UPDATE_NOTIFIER` is set; with either variable set, the CLI does not check for a newer version either.
+command:     pnpm exec astryx docs global/updates turn-off
+parent:      pnpm exec astryx docs global/updates --index
+
+name:        Center
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Center
+description: Center aligns content to the middle of its container.
+command:     pnpm exec astryx component Center
+
+name:        useAnnounce
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/hooks
+description: Imperatively announces a message to screen readers through a visually-hidden live region.
+command:     pnpm exec astryx hook useAnnounce
+
+name:        authoring/building-blocks/templates/build-the-template/package-and-test/test-template-in-app
+section:     render-the-behavior-matrix
+domain:      doc
+package:     @astryxdesign/cli
+title:       Authoring › Building Blocks › Templates › Build the template › Package and test › Test in an app › Render the behavior matrix
+description: Check the rendered hierarchy, reading order, focus order, clipping, overflow, and fallback states.
+command:     pnpm exec astryx docs authoring/building-blocks/templates/build-the-template/package-and-test/test-template-in-app render-the-behavior-matrix
+parent:      pnpm exec astryx docs authoring/building-blocks/templates/build-the-template/package-and-test/test-template-in-app --index
+
+name:        authoring/building-blocks/templates/build-the-template/template-assets/template-icons
+section:     check-icons-in-the-app
+domain:      doc
+package:     @astryxdesign/cli
+title:       Authoring › Building Blocks › Templates › Build the template › Assets › Icons › Check icons in the app
+description: When you test the template in an app (`pnpm exec astryx docs authoring/building-blocks/templates/build-the-template/package-and-test/test-template-in-app`), also confirm the following.
+command:     pnpm exec astryx docs authoring/building-blocks/templates/build-the-template/template-assets/template-icons check-icons-in-the-app
+parent:      pnpm exec astryx docs authoring/building-blocks/templates/build-the-template/template-assets/template-icons --index
+
+name:        authoring/field-reference
+section:     component-doc
+domain:      doc
+package:     @astryxdesign/cli
+title:       Authoring › Field reference › ComponentDoc
+description: The doc-type for a component directory's {Name}.doc.mjs.
+command:     pnpm exec astryx docs authoring/field-reference component-doc
+parent:      pnpm exec astryx docs authoring/field-reference --index
+
+More in packages you could add: pnpm exec astryx discover 'empty state'
+
+
+######## pnpm exec astryx search "toast alert"
+Results for "toast alert" (20 of 29)
+
+name:        Toast
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Toast
+description: Toast shows a brief, non-blocking notification to confirm an action or present temporary information; show one with `const showToast = useToast()`, which needs no provider or mounted ToastViewport: inside LayerProvider (or a ToastViewport) it uses that viewport, and otherwise the first toast mounts a fallback viewport on document.body with a development warning.
+command:     pnpm exec astryx component Toast
+
+name:        useToast
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Toast
+description: Hook for showing toast notifications from anywhere in your component tree; it needs no provider or mounted ToastViewport: inside LayerProvider (or a ToastViewport) it uses that viewport, and otherwise the first toast mounts a fallback viewport on document.body with a development warning.
+command:     pnpm exec astryx hook useToast
+
+name:        AlertDialog
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/AlertDialog
+description: AlertDialog asks the user to confirm a destructive or irreversible action before it happens.
+command:     pnpm exec astryx component AlertDialog
+
+name:        Banner
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Banner
+description: Banner shows a persistent message at the top of a page or section.
+command:     pnpm exec astryx component Banner
+
+name:        Dialog
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/Dialog
+description: Dialog displays a modal overlay that blocks interaction with the page until the user responds.
+command:     pnpm exec astryx component Dialog
+
+name:        MediaTheme
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/theme
+description: Provides token overrides for content rendered on inverted surfaces: media overlays, scrims, toasts, and tooltips.
+command:     pnpm exec astryx component MediaTheme
+
+name:        useAnnounce
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/hooks
+description: Imperatively announces a message to screen readers through a visually-hidden live region.
+command:     pnpm exec astryx hook useAnnounce
+
+name:        ToastAction
+domain:      template
+package:     @astryxdesign/core
+displayName: Toast - Action
+kind:        block
+description: Persistent toasts with a trailing button or link so the user can act on the notification, like undoing a delete or viewing a report.
+command:     pnpm exec astryx template ToastAction --type block
+
+name:        ToastDeduplication
+domain:      template
+package:     @astryxdesign/core
+displayName: Toast - Deduplication
+kind:        block
+description: Prevent duplicate toasts with uniqueID.
+command:     pnpm exec astryx template ToastDeduplication --type block
+
+name:        ToastDismiss
+domain:      template
+package:     @astryxdesign/core
+displayName: Toast - Dismiss
+kind:        block
+description: Show a persistent toast and dismiss it programmatically using the function returned by useToast.
+command:     pnpm exec astryx template ToastDismiss --type block
+
+name:        ToastShowcase
+domain:      template
+package:     @astryxdesign/core
+displayName: Toast
+kind:        block
+description: Imperative toast notifications triggered with useToast and rendered in the toast viewport.
+command:     pnpm exec astryx template ToastShowcase --type block
+
+name:        ToastStacking
+domain:      template
+package:     @astryxdesign/core
+displayName: Toast - Stacking
+kind:        block
+description: Multiple toasts stacking vertically with smooth enter and exit animations.
+command:     pnpm exec astryx template ToastStacking --type block
+
+name:        ToastTypes
+domain:      template
+package:     @astryxdesign/core
+displayName: Toast - Types
+kind:        block
+description: Info and error toast variants side by side.
+command:     pnpm exec astryx template ToastTypes --type block
+
+name:        useToastHookUsage
+domain:      template
+package:     @astryxdesign/core
+displayName: useToast - Settings Saved
+kind:        block
+description: Shows a toast from the function useToast returns: a "Settings saved" confirmation with an Undo action, a uniqueID so pressing the button again replaces the toast instead of stacking another, and an error toast when the request fails.
+command:     pnpm exec astryx template useToastHookUsage --type block
+
+name:        migration/component-migration
+section:     map-shadcn-and-radix-primitives
+domain:      doc
+package:     @astryxdesign/cli
+title:       Migration › Component Migration › Map shadcn and Radix Primitives
+description: Do not wrap old shadcn components in design system styles.
+command:     pnpm exec astryx docs migration/component-migration map-shadcn-and-radix-primitives
+parent:      pnpm exec astryx docs migration/component-migration --index
+
+name:        useImperativeAlertDialog
+domain:      hook
+package:     @astryxdesign/core
+import:      @astryxdesign/core/hooks
+description: Hook for showing an alert dialog without managing open state.
+command:     pnpm exec astryx hook useImperativeAlertDialog
+
+name:        BottomSheet
+domain:      component
+package:     @astryxdesign/core
+import:      @astryxdesign/core/BottomSheet
+description: A mobile touch surface for filters, actions, forms, and detail views that should rise from the bottom of the viewport.
+command:     pnpm exec astryx component BottomSheet
+
+name:        BottomSheetSwitcher
+domain:      component
+package:     @astryxdesign/core
+deprecated:  use BottomSheet: Write each step as its own BottomSheet with isOpen, controlled by one state value that names the open step; moving on from inside the open step replaces it in place (see BottomSheet, Replacing a sheet). BottomSheetSwitcher keeps working until a future minor release removes it.
+import:      @astryxdesign/core/BottomSheet
+description: Deprecated: write each step as its own BottomSheet with isOpen, controlled by one state value that names the open step.
+command:     pnpm exec astryx component BottomSheetSwitcher
+
+name:        authoring/building-blocks/templates/build-the-template/template-assets/template-icons
+section:     use-astryx-icon
+domain:      doc
+package:     @astryxdesign/cli
+title:       Authoring › Building Blocks › Templates › Build the template › Assets › Icons › Use Astryx Icon
+description: Use `Icon` for a standalone icon.
+command:     pnpm exec astryx docs authoring/building-blocks/templates/build-the-template/template-assets/template-icons use-astryx-icon
+parent:      pnpm exec astryx docs authoring/building-blocks/templates/build-the-template/template-assets/template-icons --index
+
+name:        getting-started
+section:     add-your-first-component
+domain:      doc
+package:     @astryxdesign/cli
+title:       Guides › Getting Started › Add your first component
+description: Import each component from its own entry, the path `pnpm exec astryx component <Name>` prints.
+command:     pnpm exec astryx docs getting-started add-your-first-component
+parent:      pnpm exec astryx docs getting-started --index
+
+More in packages you could add: pnpm exec astryx discover 'toast alert'
+
+
+######## pnpm exec astryx component Button
+package: @astryxdesign/core
+
+# Button
+
+Button triggers an action when clicked. Use it for form submissions, confirmations, navigation, or any interaction that needs a clear call to action.
+
+**Import:** `import { Button } from '@astryxdesign/core/Button';`
+
+## Usage
+
+```tsx
+<Button label="..." />
+```
+
+## Accessibility
+
+- **Text label:** Button text must have at least 4.5:1 contrast with the button background in every state. For Hover and Pointer down, measure the final background after the overlay is applied.
+- **Essential icon or spinner arc:** An icon used instead of text must have at least 3:1 contrast with the button background. The moving spinner arc must also meet 3:1. An icon beside a visible label does not need its own check.
+- **Badge text:** Badge text inside a button must have at least 4.5:1 contrast with the Badge background. Check all 14 built-in Badge colors in Rest, Hover, and Pointer down on page and surface backgrounds. This covers 336 pairs per mode. Check custom end content separately.
+- **Visible control boundary:** The button edge needs 3:1 contrast only when users need it to see the control. A text-only button can rely on its label.
+- **Keyboard focus indicator:** The focus outline needs at least 3:1 contrast with the area around the button. Check every style. Destructive buttons use a red outline.
+- **Disabled appearance:** Disabled controls do not need to meet these contrast ratios.
+
+## Props
+
+- `label`: `string` **(required)** - Accessible label.
+- `variant`: `'primary' | 'secondary' | 'ghost' | 'destructive'` = `'secondary'` - Visual style variant.
+- `size`: `'sm' | 'md' | 'lg'` = `'md'` - Size variant.
+- `elevation`: `'none' | 'low' | 'med' | 'high'` = `'none'` - Resting shadow depth for floating buttons (e.g. a FAB).
+- `type`: `'button' | 'submit' | 'reset'` = `'button'` - HTML button type attribute.
+- `name`: `string` - HTML name attribute for form submission.
+- `value`: `string | number | readonly string[]` - HTML value attribute for form submission.
+- `form`: `string` - Associates the button with a form element by ID.
+- `isLoading`: `boolean` = `false` - Shows a loading spinner and blocks re-activation while staying focusable (aria-busy + aria-disabled, not native disabled, so keyboard focus is never dropped mid-action).
+- `isInterruptible`: `boolean` = `false` - Keep the button clickable while a clickAction is pending: the spinner and aria-busy still show, but the button is not disabled and the action is not deduped, so a re-click lands and interrupts the in-flight action with a fresh one.
+- `isDisabled`: `boolean` = `false` - Disables the button.
+- `icon`: `ReactNode` - Icon element rendered before the label text.
+- `isIconOnly`: `boolean` = `false` - When true, renders as a square icon-only button with label as aria-label.
+- `width`: `SizeValue` - Width of the button.
+- `children`: `ReactNode` - Optional override for visible text.
+- `endContent`: `ReactElement<IconProps> | ReactElement<BadgeProps>` - Trailing icon or badge rendered after the label.
+- `tooltip`: `string` - Tooltip text shown on hover.
+- `onClick`: `(e: MouseEvent) => void` - Standard click handler (passed through from ButtonHTMLAttributes).
+- `clickAction`: `(e: MouseEvent) => void | Promise<void>` - Async click handler.
+- `href`: `string` - When provided, renders the button as a link element (<a> or custom link component).
+- `as`: `ComponentType` - Custom link component to use when href is provided (e.g. Next.js Link).
+- `ref`: `Ref<HTMLButtonElement>` - In link mode (with `href` and not disabled) the ref receives the link element, the anchor or the link component's element, although the type names `HTMLButtonElement`; otherwise it receives the button.
+- `target`: `string` - HTML target attribute when rendered as a link (e.g. "_blank").
+- `rel`: `string` - HTML rel attribute when rendered as a link (e.g. "noopener noreferrer").
+
+Each prop's whole description: `pnpm exec astryx component Button --props`
+
+Full output, with anatomy, best practices, examples and theming (classes, data attributes, CSS variables): `pnpm exec astryx component Button --detail full`
+
+
+######## pnpm exec astryx component TextField
+Error: No component named "TextField"
+
+  TextInput  (keyword "textfield")
+  TextArea  (keyword "textfield")
+
+
+######## pnpm exec astryx component Card
+package: @astryxdesign/core
+
+# Card
+
+Card is a bordered, elevated container for discrete, self-contained items: things you could reorder, remove, or interact with independently. Cards are NOT the default layout tool. Most content groups don't need a container at all; spacing and alignment create visual grouping naturally. Only reach for a Card when items need clear interaction boundaries or visual comparison in a grid.
+
+**Import:** `import { Card } from '@astryxdesign/core/Card';`
+
+## Props
+
+- `width`: `SizeValue` - Width of the card (number = pixels, string = used as-is).
+- `height`: `SizeValue` - Height of the card (number = pixels, string = used as-is).
+- `maxWidth`: `SizeValue` - Maximum width of the card.
+- `minHeight`: `SizeValue` - Minimum height of the card.
+- `children`: `ReactNode` - Content to render inside the card: one discrete item; a page’s people, principles or contacts are page content, so set them under headings with Dividers or in one List, not a Card each, on a phone too.
+- `padding`: `0 | 0.5 | 1 | 1.5 | 2 | 3 | 4 | 5 | 6 | 8 | 10` = `the theme's card padding (spacing step 4 with no theme)` - Internal padding using the spacing scale.
+- `variant`: `'default' | 'transparent' | 'muted' | 'blue' | 'cyan' | 'gray' | 'green' | 'orange' | 'pink' | 'purple' | 'red' | 'teal' | 'yellow'` = `'default'` - Background color variant.
+- `elevation`: `'none' | 'low' | 'med' | 'high'` = `'none'` - Resting shadow depth.
+
+Each prop's whole description: `pnpm exec astryx component Card --props`
+
+Full output, with anatomy, best practices, examples and theming (classes, data attributes, CSS variables): `pnpm exec astryx component Card --detail full`
+
+
+######## pnpm exec astryx component Text
+package: @astryxdesign/core
+
+# Text
+
+Text renders styled body text and headings from the theme. Use Text with a semantic type for body copy, labels, and captions, and Heading for section titles that output the correct h1–h6 element.
+
+**Import:** `import { Text } from '@astryxdesign/core/Text';`
+
+## Usage
+
+```tsx
+<Text>...</Text>
+```
+
+## Props
+
+- `type`: `'body' | 'large' | 'label' | 'supporting' | 'code' | 'display-1' | 'display-2' | 'display-3' | 'inherit'` = `'body'` - Semantic text type.
+- `children`: `ReactNode` **(required)** - Text content.
+- `size`: `'4xs' | '3xs' | '2xs' | 'xsm' | 'sm' | 'base' | 'lg' | 'xl' | '2xl' | '3xl' | '4xl'` - Explicit font size override.
+- `color`: `'primary' | 'secondary' | 'disabled' | 'placeholder' | 'accent' | 'inherit'` - Text color.
+- `weight`: `'normal' | 'medium' | 'semibold' | 'bold'` - Font weight override.
+- `display`: `'inline' | 'block'` = `'inline'` - Display type.
+- `as`: `'span' | 'p' | 'div' | 'label' | 'h1' | 'h2' | 'h3'` = `'span'` - HTML element to render.
+- `maxLines`: `number` = `0` - Maximum lines before truncation.
+- `hasTruncateTooltip`: `boolean | 'above' | 'below' | 'start' | 'end'` = `true` - Controls tooltip behavior for truncated text.
+- `wordBreak`: `'break-word' | 'break-all'` - Word break behavior when truncating.
+- `textWrap`: `'wrap' | 'nowrap' | 'balance' | 'pretty'` - Text wrapping behavior.
+- `justify`: `'start' | 'center' | 'end'` = `'start'` - Text alignment (justification).
+- `hasCapsize`: `boolean` = `false` - Enable optical alignment using text-box-trim.
+- `hasStrikethrough`: `boolean` = `false` - Apply strikethrough text decoration.
+- `hasTabularNumbers`: `boolean` = `false` - Use tabular (monospace) numbers for aligned numeric data.
+- `id`: `string` - HTML id attribute.
+- `xstyle`: `StyleXStyles` - StyleX styles for layout customization (margins, positioning, sizing).
+
+## Components
+
+Heading: read it with `pnpm exec astryx component Heading`.
+
+Each prop's whole description: `pnpm exec astryx component Text --props`
+
+Full output, with anatomy, best practices, examples and theming (classes, data attributes, CSS variables): `pnpm exec astryx component Text --detail full`
+
+
+######## pnpm exec astryx component Heading
+package: @astryxdesign/core
+
+# Heading
+
+Semantic heading component that renders h1-h6 elements with themed styling, themed sizing via type scale tokens, and line-clamp truncation.
+
+**Import:** `import { Heading } from '@astryxdesign/core/Heading';`
+
+## Usage
+
+```tsx
+<Heading level={...}>...</Heading>
+```
+
+## Props
+
+- `level`: `1 | 2 | 3 | 4 | 5 | 6` **(required)** - Heading level.
+- `type`: `'display-1' | 'display-2' | 'display-3'` - Display type variant.
+- `weight`: `'normal' | 'medium' | 'semibold' | 'bold'` - Explicit font-weight override.
+- `children`: `ReactNode` **(required)** - Heading content.
+- `accessibilityLevel`: `1 | 2 | 3 | 4 | 5 | 6` - Accessibility level override.
+- `color`: `'primary' | 'secondary' | 'disabled' | 'placeholder' | 'accent' | 'inherit'` = `'primary'` - Text color.
+- `display`: `'inline' | 'block'` = `'block'` - Display type.
+- `maxLines`: `number` = `0` - Maximum lines before truncation.
+- `hasTruncateTooltip`: `boolean | 'above' | 'below' | 'start' | 'end'` = `true` - Controls tooltip behavior for truncated text.
+- `wordBreak`: `'break-word' | 'break-all'` - Word break behavior when truncating.
+- `textWrap`: `'wrap' | 'nowrap' | 'balance' | 'pretty'` - Text wrapping behavior.
+- `justify`: `'start' | 'center' | 'end'` = `'start'` - Text alignment (justification).
+- `hasCapsize`: `boolean` = `false` - Enable optical alignment using text-box-trim.
+- `hasStrikethrough`: `boolean` = `false` - Apply strikethrough text decoration.
+- `id`: `string` - HTML id attribute.
+- `xstyle`: `StyleXStyles` - StyleX styles applied to the heading element.
+- `className`: `string` - CSS class name applied to the heading element.
+- `style`: `React.CSSProperties` - Inline styles applied to the heading element.
+- `ref`: `React.Ref<HTMLHeadingElement>` - Ref forwarded to the heading element.
+
+Each prop's whole description: `pnpm exec astryx component Heading --props`
+
+Full output, with anatomy, best practices, examples and theming (classes, data attributes, CSS variables): `pnpm exec astryx component Heading --detail full`
+
+
+######## pnpm exec astryx component Tabs
+Error: No component named "Tabs"
+
+  Tab  (same name)
+  TabList  (keyword "tabs")
+  SegmentedControl  (keyword "tabs")
+
+
+######## pnpm exec astryx component Dialog
+package: @astryxdesign/core
+
+# Dialog
+
+Dialog displays a modal overlay that blocks interaction with the page until the user responds. Use it for delete confirmations, edit forms, terms acceptance, or any decision that should not be skipped.
+
+**Import:** `import { Dialog } from '@astryxdesign/core/Dialog';`
+
+## Usage
+
+```tsx
+<Dialog isOpen={...} onOpenChange={...}>...</Dialog>
+```
+
+## Props
+
+- `isOpen`: `boolean` **(required)** - Whether the dialog is open.
+- `onOpenChange`: `(isOpen: boolean) => unknown` **(required)** - Callback when dialog visibility changes.
+- `children`: `ReactNode` **(required)** - Dialog content.
+- `width`: `number | string` = `400` - Preferred width of the dialog in pixels or any CSS value.
+- `maxHeight`: `number | string` = `'75dvh'` - Maximum height of the dialog.
+- `position`: `DialogPosition` - Static position for the dialog; centered by default when omitted.
+- `variant`: `'standard' | 'fullscreen'` = `'standard'` - Dialog variant: fullscreen expands to fill the entire viewport.
+- `purpose`: `'required' | 'form' | 'info'` = `'info'` - Controls dismissal behavior: required disables Escape and backdrop click; form disables backdrop click after interaction; info allows both.
+- `padding`: `0 | 0.5 | 1 | 1.5 | 2 | 3 | 4 | 5 | 6 | 8 | 10` - Internal padding of the dialog using the spacing scale step.
+- `isInline`: `boolean` = `false` - Renders dialog content inline without the <dialog> element, backdrop, or modal behavior.
+
+## Components
+
+DialogHeader, useImperativeDialog: read them in one call with `pnpm exec astryx component DialogHeader useImperativeDialog`.
+
+Each prop's whole description: `pnpm exec astryx component Dialog --props`
+
+Full output, with anatomy, best practices, examples and theming (classes, data attributes, CSS variables): `pnpm exec astryx component Dialog --detail full`
+
+
+######## pnpm exec astryx component Drawer
+package: @astryxdesign/core
+
+# Drawer
+
+A side panel that floats above page content for inspectors and detail views: the "click a table row, see its details" pattern. Unlike a docked panel it overlays the layout instead of reflowing it. Works on desktop and touch: the width budget applies on desktop and the panel preserves a 56px page reveal below 640px without exceeding the width budget. Escape closes the drawer (unless purpose is required) and focus returns to the element that opened it. Entry/exit slide animation respects prefers-reduced-motion. On a phone or tablet (a coarse primary pointer), a tap or a drag that lands while the drawer is still sliding in reaches nothing (for a drawer without a scrim, only one on the panel: the page stays live), and the drawer finishes sliding in; keys and assistive technology stay live, and a mouse or a trackpad still clicks: at once when it was the last pointer used, otherwise once it moves. Stacking contract: sibling drawers stack last-opened on top, Escape closes only the topmost, and closing peels innermost-first; render them as siblings, never nested.
+
+**Import:** `import { Drawer } from '@astryxdesign/core/Drawer';`
+
+## Usage
+
+```tsx
+<Drawer isOpen={...} onOpenChange={...} label="...">...</Drawer>
+```
+
+## Props
+
+- `isOpen`: `boolean` **(required)** - Whether the drawer is open.
+- `onOpenChange`: `(isOpen: boolean) => void` **(required)** - Called when the drawer requests an open-state change.
+- `label`: `string` **(required)** - Accessible label for the drawer.
+- `children`: `ReactNode` **(required)** - Drawer content, rendered inside a full-height scrollable area.
+- `side`: `'start' | 'end'` = `'end'` - Edge the drawer slides from: 'end' is right in LTR (the inspector convention), 'start' is left.
+- `width`: `number | string` = `400` - Desktop width budget.
+- `experimental`: `{isFullWidthOnMobile?: boolean}` **(experimental)** - Experimental options: anything in this object may change or be removed in a patch release, and omitting it keeps the stable behavior.
+- `hasScrim`: `boolean` = `true` - Modal scrim behind the drawer.
+- `purpose`: `'required' | 'form' | 'info'` = `'info'` - Configures implicit dismissal, matching Dialog.
+- `padding`: `0 | 0.5 | 1 | 1.5 | 2 | 3 | 4 | 5 | 6 | 8 | 10` - Internal padding of the drawer content using the spacing scale, matching Dialog.
+
+Each prop's whole description: `pnpm exec astryx component Drawer --props`
+
+Full output, with anatomy, best practices, examples and theming (classes, data attributes, CSS variables): `pnpm exec astryx component Drawer --detail full`
+
+
+######## pnpm exec astryx component Badge
+package: @astryxdesign/core
+
+# Badge
+
+Badge highlights a status or category at a glance. Use it sparingly: only when a value represents a distinct state (Active, Failed) or a grouping tag (Engineering, Design). Most metadata (dates, durations, counts, descriptions) should be plain description text, not badges.
+
+**Import:** `import { Badge } from '@astryxdesign/core/Badge';`
+
+## Usage
+
+```tsx
+<Badge label={...} />
+```
+
+## Props
+
+- `variant`: `'neutral' | 'info' | 'success' | 'warning' | 'error' | 'blue' | 'cyan' | 'green' | 'orange' | 'pink' | 'purple' | 'red' | 'teal' | 'yellow'` = `'neutral'` - Visual style variant; a status repeated on every item reads quieter as a StatusDot with Text (a `neutral` dot for done states such as Resolved), so keep a solid semantic Badge for the rare item that needs attention.
+- `label`: `ReactNode` **(required)** - Badge text content.
+- `icon`: `ReactNode` - Optional leading icon.
+
+Each prop's whole description: `pnpm exec astryx component Badge --props`
+
+Full output, with anatomy, best practices, examples and theming (classes, data attributes, CSS variables): `pnpm exec astryx component Badge --detail full`
+
+
+######## pnpm exec astryx component Item
+package: @astryxdesign/core
+
+# Item
+
+A single, flexible item primitive that unifies the "start content + label + description + end content" pattern across Astryx. Use it wherever you need a structured row: dropdown menus, selectors, contact lists, notifications, file browsers, and activity feeds.
+
+**Import:** `import { Item } from '@astryxdesign/core/Item';`
+
+## Components
+
+### Item
+
+- `label`: `ReactNode` **(required)** - Primary text identifying this item.
+- `marker`: `ReactNode` - Marker rendered before startContent as a direct flex child.
+- `startContent`: `ReactNode` - Content rendered before the label/description area, such as an icon, avatar, or checkbox.
+- `description`: `ReactNode` - Secondary text: subtitle, description, or supporting info.
+- `endContent`: `ReactNode` - Content rendered after the label/description area, such as badges, metadata, timestamps, or action buttons.
+- `as`: `'div' | 'li' | 'span' | ElementType` = `'div'` - What the root renders as: an HTML element, or a component for a caller that needs the root to be something else.
+- `align`: `'center' | 'start' | 'first-line'` = `'center'` - Vertical alignment of start/end content slots.
+- `density`: `'compact' | 'balanced' | 'spacious'` = `'balanced'` - Spacing density.
+- `labelLines`: `number` - Max lines before label truncates with ellipsis.
+- `descriptionLines`: `number` - Max lines before description truncates with ellipsis.
+- `layout`: `'stacked' | 'inline'` = `'stacked'` - How the label and description sit together.
+- `onClick`: `(event: MouseEvent) => void` - Click handler.
+- `interactiveRef`: `RefObject<HTMLElement | null>` - Ref to a nested control (e.g. a checkbox in startContent) that owns the item's keyboard access and action.
+- `href`: `string` - Link URL.
+- `target`: `'_blank' | '_self'` - Link target.
+- `rel`: `string` - Link relationship tokens.
+- `isHighlighted`: `boolean` = `false` - Highlighted state (hover/keyboard focus appearance).
+- `isSelected`: `boolean` = `false` - Selected state.
+- `isDisabled`: `boolean` = `false` - Disabled state.
+- `swipe`: `Swipe` - Swipe actions for touch, made by createSwipe({leading?, trailing?, swipeBehavior?}): the verbs a sideways drag uncovers on each side, outermost last, each `{id, label, icon?, onActivate({id, itemKey}), isDisabled?, variant?: ItemSwipeActionVariant, hasRemoval?}`; `itemKey` is the `ListItem`'s, `undefined` on a plain `Item`.
+- `swipeActions`: `{leading?: ItemSwipeAction[]; trailing?: ItemSwipeAction[]}` - Deprecated (DEP-0017): pass swipe={createSwipe({leading, trailing})} instead.
+- `swipeBehavior`: `'reveal' | 'commit'` = `'reveal'` - Deprecated (DEP-0017): pass swipeBehavior in createSwipe's options instead.
+- `ref`: `React.Ref<HTMLElement>` - Ref forwarded to the root element, whose type follows `as`.
+- `xstyle`: `StyleXStyles` - StyleX styles for layout customization (margins, positioning, sizing).
+- `className`: `string` - CSS class name(s) for the root element.
+- `style`: `React.CSSProperties` - Inline styles for the root element.
+- `data-testid`: `string` - Test selector for automated testing frameworks.
+
+Each prop's whole description: `pnpm exec astryx component Item --props`
+
+Full output, with anatomy, best practices, examples and theming (classes, data attributes, CSS variables): `pnpm exec astryx component Item --detail full`
+
+
+######## pnpm exec astryx component List
+package: @astryxdesign/core
+
+# List
+
+A vertical collection of items with consistent spacing, dividers, and optional markers. Supports headers, icons, avatars, badges, and interactive items with click or link behavior. Use it to display ordered or unordered groups of related content.
+
+**Import:** `import { List } from '@astryxdesign/core/List';`
+
+## Props
+
+- `children`: `ReactNode` - List items (ListItem components).
+- `density`: `'compact' | 'balanced' | 'spacious'` = `'balanced'` - Spacing density for items.
+- `hasDividers`: `boolean` = `false` - Show dividers between items.
+- `animatedLayout`: `AnimatedLayout` - The handle from useAnimatedLayout({containerRef}).
+- `reorderable`: `Reorderable` - Makes the rows reorderable, with the object createReorderable({onReorder, isReorderable, handle}) makes: each ListItem with an itemKey gets a reorder handle, at its end unless the object's handle.placement is 'start'.
+- `edge`: `'padded' | 'flush' | 'outset' | 'bleed'` = `'padded'` - Where each row's text, dividers, and hover and selection backgrounds sit, relative to the list's edges and the container around it.
+- `edgeCompensation`: `'inline'` - Deprecated: use edge="outset", which this sets.
+- `header`: `ReactNode` - Header content, associated with the list via aria-labelledby.
+- `listStyle`: `'none' | 'disc' | 'decimal' | 'circle'` = `'none'` - List marker style.
+- `start`: `number` = `1` - Starting number for ordered lists (listStyle='decimal').
+- `xstyle`: `StyleXStyles` - StyleX styles for layout customization (margins, positioning, sizing).
+
+## Components
+
+ListItem: read it with `pnpm exec astryx component ListItem`.
+
+## Component Icon Slots
+
+**Component icon slots** - set in `defineTheme({componentIcons})` to a shared icon name, `null`, a partial `{icon, variant, size}` request, or a function of the slot state.
+
+| Slot | State | Fallback | Role | `null` |
+|---|---|---|---|---|
+| `list-reorder-handle` | none | `drag` at the `sm` size | The grip on a reorderable row's reorder handle (`reorderable`). The handle is the grip alone, in a 1rem box. The slot's `size` changes only the icon, centred on that box: the handle's target and the room rows keep for it stay the same. | The handle draws no grip. It keeps its name, its place, its target and its drag. |
+
+Each prop's whole description: `pnpm exec astryx component List --props`
+
+Full output, with anatomy, best practices, examples and theming (classes, data attributes, CSS variables): `pnpm exec astryx component List --detail full`

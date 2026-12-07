@@ -1,0 +1,86 @@
+{
+  "slug": "garage-nord",
+  "name": "Гараж Север",
+  "description": "Автосервис: масло, диагностика, шиномонтаж, ГРМ.",
+  "timezone": "Asia/Yekaterinburg",
+  "phone": "+7 000 000-00-02",
+  "address": "Адрес образца, 2",
+  "accent": "#FFB020",
+  "booking": {
+    "slotMinutes": 60,
+    "minNoticeMinutes": 120,
+    "cancelBeforeHours": 12
+  },
+  "resources": [
+    {
+      "name": "Подъёмник 1"
+    },
+    {
+      "name": "Подъёмник 2"
+    },
+    {
+      "name": "Яма"
+    }
+  ],
+  "services": [
+    {
+      "name": "Замена масла",
+      "price": 2500,
+      "durationMinutes": 60,
+      "bufferMinutes": 0
+    },
+    {
+      "name": "Диагностика ходовой",
+      "price": 1800,
+      "durationMinutes": 60,
+      "bufferMinutes": 0
+    },
+    {
+      "name": "Шиномонтаж",
+      "price": 3000,
+      "durationMinutes": 120,
+      "bufferMinutes": 0
+    },
+    {
+      "name": "Замена ГРМ",
+      "price": 12000,
+      "durationMinutes": 480,
+      "bufferMinutes": 60
+    }
+  ],
+  "hours": {
+    "mon": {
+      "open": "08:00",
+      "close": "17:00"
+    },
+    "tue": {
+      "open": "08:00",
+      "close": "17:00"
+    },
+    "wed": {
+      "open": "08:00",
+      "close": "17:00"
+    },
+    "thu": {
+      "open": "08:00",
+      "close": "17:00"
+    },
+    "fri": {
+      "open": "08:00",
+      "close": "17:00"
+    },
+    "sat": {
+      "open": "09:00",
+      "close": "14:00"
+    },
+    "sun": null
+  },
+  "daysOff": [],
+  "owner": {
+    "email": "owner-garage@example.com"
+  },
+  "images": {
+    "hero": "photos/hero.jpg",
+    "logo": "photos/logo.png"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "graphite",
+  "name": "GRAPHITE Detailing",
+  "description": "Студия детейлинга: мойка, полировка, керамика, химчистка.",
+  "timezone": "Europe/Moscow",
+  "phone": "+7 000 000-00-01",
+  "address": "Адрес образца, 1",
+  "accent": "#4690FF",
+  "booking": {
+    "slotMinutes": 30,
+    "minNoticeMinutes": 60,
+    "cancelBeforeHours": 24
+  },
+  "resources": [
+    {
+      "name": "Бокс 1"
+    },
+    {
+      "name": "Бокс 2"
+    }
+  ],
+  "services": [
+    {
+      "name": "Комплексная мойка",
+      "price": 3500,
+      "durationMinutes": 90,
+      "bufferMinutes": 30
+    },
+    {
+      "name": "Химчистка салона",
+      "price": 8000,
+      "durationMinutes": 240,
+      "bufferMinutes": 60
+    },
+    {
+      "name": "Полировка кузова",
+      "price": 15000,
+      "durationMinutes": 480,
+      "bufferMinutes": 60
+    },
+    {
+      "name": "Керамика (2 дня)",
+      "price": 45000,
+      "durationMinutes": 2880,
+      "bufferMinutes": 120
+    }
+  ],
+  "hours": {
+    "mon": {
+      "open": "10:00",
+      "close": "20:00"
+    },
+    "tue": {
+      "open": "10:00",
+      "close": "20:00"
+    },
+    "wed": {
+      "open": "10:00",
+      "close": "20:00"
+    },
+    "thu": {
+      "open": "10:00",
+      "close": "20:00"
+    },
+    "fri": {
+      "open": "10:00",
+      "close": "20:00"
+    },
+    "sat": {
+      "open": "10:00",
+      "close": "20:00"
+    },
+    "sun": null
+  },
+  "daysOff": [],
+  "owner": {
+    "email": "owner-graphite@example.com"
+  },
+  "images": {
+    "hero": "photos/hero.jpg",
+    "logo": "photos/logo.png"
+  }
+}

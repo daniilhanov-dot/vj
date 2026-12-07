@@ -1,0 +1,107 @@
+html { scroll-behavior: smooth; }
+* { box-sizing: border-box; }
+body { overflow-x: hidden; }
+button, a, input { -webkit-tap-highlight-color: transparent; }
+
+.glass-panel, .liquid-card, .liquid-nav, .liquid-sheet {
+  border: 1px solid rgba(255,255,255,.12);
+  background: linear-gradient(135deg, rgba(255,255,255,.105), rgba(255,255,255,.045));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 18px 50px rgba(0,0,0,.24);
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+}
+.liquid-pill, .liquid-primary, .liquid-ghost, .glass-button {
+  border: 1px solid rgba(255,255,255,.13);
+  text-decoration: none;
+  transition: transform .22s cubic-bezier(.2,.8,.2,1), background .22s, border-color .22s, box-shadow .22s;
+}
+.liquid-pill:active, .liquid-primary:active, .liquid-ghost:active, .glass-button:active { transform: scale(.96); }
+.liquid-primary, .glass-button.primary { background: var(--studio-accent); color: white; box-shadow: 0 12px 28px color-mix(in srgb, var(--studio-accent) 28%, transparent); }
+.liquid-primary { min-height: 50px; border-radius: 16px; padding: 0 18px; border: 0; font-weight: 700; }
+.liquid-ghost { min-height: 50px; width: 100%; margin-top: 8px; border-radius: 16px; background: rgba(255,255,255,.06); color: white; }
+.glass-button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 14px; padding: 0 14px; color: white; background: rgba(255,255,255,.08); }
+
+.top-glass-bar { position: absolute; z-index: 25; top: calc(14px + env(safe-area-inset-top)); right: 14px; left: 14px; display: flex; align-items: center; justify-content: space-between; pointer-events: none; }
+.top-glass-bar > * { pointer-events: auto; }
+.top-account-label { display: flex; min-height: 46px; align-items: center; padding: 0 16px; border-radius: 999px; background: rgba(12,13,16,.52); color: white; backdrop-filter: blur(18px); }
+.top-account-avatar { display: grid; width: 48px; height: 48px; place-items: center; overflow: hidden; border: 1px solid rgba(255,255,255,.22); border-radius: 50%; background: rgba(12,13,16,.64); color: white; text-decoration: none; box-shadow: 0 10px 30px rgba(0,0,0,.28); backdrop-filter: blur(18px); }
+.top-account-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.top-account-avatar span { font-size: 12px; font-weight: 800; }
+
+.hero { animation: heroEnter .9s cubic-bezier(.2,.8,.2,1) both; }
+.hero-image { transform: scale(1.03); animation: imageDrift 14s ease-in-out infinite alternate; }
+.service-card { animation: cardEnter .6s cubic-bezier(.2,.8,.2,1) both; transition: transform .25s, border-color .25s, background .25s; }
+.service-card:nth-child(2n) { animation-delay: .06s; }
+.service-card:hover { transform: translateY(-4px); border-color: rgba(255,255,255,.2); }
+.bottom-nav { animation: navEnter .7s .15s cubic-bezier(.2,.8,.2,1) both; }
+.bottom-nav button { transition: color .2s, background .2s, transform .2s; }
+.bottom-nav button:active { transform: scale(.94); }
+.booking-backdrop { animation: fadeIn .22s ease both; }
+.booking-sheet { animation: sheetEnter .38s cubic-bezier(.2,.8,.2,1) both; }
+.loading-orb { width: 54px; height: 54px; margin: 0 auto 14px; border-radius: 50%; background: var(--studio-accent); filter: blur(.2px); box-shadow: 0 0 50px color-mix(in srgb, var(--studio-accent) 45%, transparent); animation: pulse 1.2s ease-in-out infinite; }
+
+.account-page { position: relative; min-height: 100vh; overflow: hidden; padding: 92px 20px 40px; background: radial-gradient(circle at 80% 10%, color-mix(in srgb, var(--studio-accent) 16%, transparent), transparent 22rem), #090a0c; }
+.account-aurora { position: fixed; inset: -30%; z-index: 0; pointer-events: none; background: radial-gradient(circle at 30% 30%, rgba(70,144,255,.12), transparent 22%), radial-gradient(circle at 70% 60%, rgba(255,255,255,.06), transparent 18%); filter: blur(20px); animation: aurora 12s ease-in-out infinite alternate; }
+.account-page > *:not(.account-aurora) { position: relative; z-index: 1; }
+.account-header { max-width: 1120px; height: 68px; margin: 0 auto 14px; border-radius: 22px; display: flex; align-items: center; justify-content: space-between; padding: 8px; }
+.account-mark { width: 48px; height: 48px; border-radius: 50%; text-decoration: none; }
+.profile-hero { max-width: 1120px; min-height: 230px; margin: 0 auto 14px; border-radius: 28px; display: grid; grid-template-columns: 150px 1fr; align-items: center; gap: 24px; padding: 24px; }
+.profile-avatar { position: relative; width: 150px; height: 150px; overflow: visible; border: 1px solid rgba(255,255,255,.16); border-radius: 38px; background: rgba(255,255,255,.08); color: white; padding: 0; box-shadow: 0 20px 50px rgba(0,0,0,.28); }
+.profile-avatar img { width: 100%; height: 100%; border-radius: inherit; object-fit: cover; }
+.profile-avatar b { position: absolute; right: -8px; bottom: -8px; display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid rgba(255,255,255,.18); border-radius: 50%; background: var(--studio-accent); font-size: 22px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+.profile-copy h1 { margin: 8px 0; font-size: clamp(38px, 8vw, 72px); letter-spacing: -.05em; }
+.profile-copy p { max-width: 560px; }
+.profile-grid { max-width: 1120px; margin: 0 auto 14px; display: grid; grid-template-columns: 1fr 340px; gap: 14px; }
+.profile-card, .profile-balance { border-radius: 28px; padding: 22px; }
+.profile-card { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.profile-card .card-heading, .profile-card button { grid-column: 1/-1; }
+.card-heading { display: flex; align-items: flex-start; justify-content: space-between; }
+.card-heading h2 { margin: 4px 0 8px; }
+.card-heading > span { color: rgba(255,255,255,.25); font-size: 38px; }
+.profile-card label { display: grid; gap: 8px; color: #adb3bc; font-size: 13px; }
+.profile-card label:last-of-type { grid-column: 1/-1; }
+.profile-card input { min-height: 54px; width: 100%; border: 1px solid rgba(255,255,255,.11); border-radius: 16px; outline: none; background: rgba(255,255,255,.055); color: white; padding: 0 14px; transition: border-color .2s, box-shadow .2s, background .2s; }
+.profile-card input:focus { border-color: var(--studio-accent); background: rgba(255,255,255,.08); box-shadow: 0 0 0 4px color-mix(in srgb, var(--studio-accent) 14%, transparent); }
+.profile-balance { min-height: 210px; display: flex; flex-direction: column; justify-content: space-between; }
+.profile-balance h2 { margin: 8px 0; font-size: 52px; }
+.profile-balance button { width: 100%; margin-top: 14px; }
+.bookings-section { max-width: 1120px; margin: 38px auto 14px; }
+.account-bookings { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.account-booking { min-height: 210px; border-radius: 24px; padding: 20px; }
+.account-booking h2 { margin: 16px 0 8px; }
+.booking-card-top { display: flex; align-items: center; gap: 8px; }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: #7fd9a2; box-shadow: 0 0 16px #7fd9a2; }
+.status-cancelled { background: #ff6b6b; box-shadow: 0 0 16px #ff6b6b; }
+.status-done { background: #4690ff; box-shadow: 0 0 16px #4690ff; }
+.booking-card-bottom { display: flex; justify-content: space-between; margin: 26px 0 14px; }
+.account-empty { min-height: 300px; display: grid; place-items: center; align-content: center; gap: 10px; border-radius: 28px; text-align: center; }
+.empty-icon { display: grid; width: 70px; height: 70px; place-items: center; border-radius: 22px; background: color-mix(in srgb, var(--studio-accent) 20%, rgba(255,255,255,.05)); font-size: 28px; }
+.account-legal-links { max-width: 1120px; height: 64px; margin: 14px auto 0; display: flex; align-items: center; justify-content: center; gap: 22px; border-radius: 22px; }
+.account-legal-links a { color: #adb3bc; text-decoration: none; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+@keyframes heroEnter { from { opacity: 0; transform: scale(.98); } to { opacity: 1; transform: scale(1); } }
+@keyframes imageDrift { to { transform: scale(1.08) translateY(-1.5%); } }
+@keyframes cardEnter { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes navEnter { from { opacity: 0; transform: translate(-50%, 20px) scale(.96); } to { opacity: 1; transform: translate(-50%, 0) scale(1); } }
+@keyframes sheetEnter { from { opacity: 0; transform: translateY(70px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pulse { 50% { transform: scale(.78); opacity: .72; } }
+@keyframes aurora { to { transform: translate3d(4%, -2%, 0) rotate(3deg); } }
+
+@media (max-width: 680px) {
+  .top-glass-bar { top: calc(10px + env(safe-area-inset-top)); right: 10px; left: 10px; }
+  .top-account-label { min-height: 44px; }
+  .account-page { padding: 82px 12px 28px; }
+  .profile-hero { grid-template-columns: 96px 1fr; min-height: 170px; gap: 14px; padding: 16px; }
+  .profile-avatar { width: 96px; height: 96px; border-radius: 28px; }
+  .profile-copy h1 { font-size: 34px; }
+  .profile-grid { grid-template-columns: 1fr; }
+  .profile-card { grid-template-columns: 1fr; }
+  .profile-card label, .profile-card label:last-of-type { grid-column: 1; }
+  .profile-card .card-heading, .profile-card button { grid-column: 1; }
+  .account-bookings { grid-template-columns: 1fr; }
+  .account-legal-links { height: auto; min-height: 60px; flex-wrap: wrap; gap: 12px; padding: 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
